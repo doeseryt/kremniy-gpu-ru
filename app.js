@@ -1,5 +1,5 @@
 /* ==========================================================================
-   КРЕМНИЙ — Ручной выбор видеокарт (без пресетов, до 10 штук одновременно)
+   КРЕМНИЙ // СТЕНД — Ручной выбор до 10 видеокарт (ПК и Ноутбуки)
    ========================================================================== */
 
 (() => {
@@ -8,9 +8,9 @@
   const state = {
     allGpus: [],
     gpuMap: new Map(),
-    selectedIds: [], // пусто по умолчанию — пользователь сам тыкает нужные карты
+    selectedIds: [],
     mode: '1440p',
-    refMode: 'first', // 'first' | 'weakest'
+    refMode: 'first',
     formFilter: 'ALL',
     vendorFilter: 'ALL',
     searchQuery: '',
@@ -56,6 +56,8 @@
       minimumFractionDigits: d,
       maximumFractionDigits: d,
     }).format(n);
+
+  const pad2 = (n) => String(n).padStart(2, '0');
 
   const esc = (s) =>
     String(s)
@@ -114,7 +116,7 @@
   async function loadGpus(forceRefresh = false) {
     if (forceRefresh) {
       el.refreshPricesBtn.disabled = true;
-      el.refreshPricesBtn.textContent = '⟳ Обновляем...';
+      el.refreshPricesBtn.textContent = '⟳ ПАРСИНГ...';
     }
     try {
       let data = null;
@@ -147,10 +149,10 @@
       renderHeader();
       renderAll();
     } catch (_) {
-      el.liveStatusText.textContent = 'Ошибка загрузки базы';
+      el.liveStatusText.textContent = 'ОШИБКА СЕТИ';
     } finally {
       el.refreshPricesBtn.disabled = false;
-      el.refreshPricesBtn.textContent = '↻ Цены РФ';
+      el.refreshPricesBtn.textContent = '↻ ЦЕНЫ РФ';
     }
   }
 
@@ -158,19 +160,19 @@
     const total = state.allGpus.length;
     const desk = state.allGpus.filter((g) => g.form_factor === 'desktop').length;
     const lap = state.allGpus.filter((g) => g.form_factor === 'laptop').length;
-    el.dbCountSub.textContent = `${total} видеокарт (ПК: ${desk}, Ноутбуки: ${lap}) • до 10 шт.`;
+    el.dbCountSub.textContent = `${total} ЧИПОВ (ПК: ${desk} / НОУТБУКИ: ${lap}) • МАКС. 10 СЛОТОВ`;
 
     el.formFilters.querySelectorAll('[data-form]').forEach((b) => {
-      if (b.dataset.form === 'ALL') b.textContent = `Все (${total})`;
+      if (b.dataset.form === 'ALL') b.textContent = `ВСЕ (${total})`;
       if (b.dataset.form === 'desktop') b.textContent = `ПК (${desk})`;
-      if (b.dataset.form === 'laptop') b.textContent = `Ноутбуки (${lap})`;
+      if (b.dataset.form === 'laptop') b.textContent = `НОУТБУКИ (${lap})`;
     });
   }
 
   function renderHeader() {
     const usdStr = state.cbr?.usd ? ` • ${fmtNum(state.cbr.usd, 1)} ₽/$` : '';
     el.liveStatusText.textContent =
-      state.catalogOffers > 0 ? `Онлайн РФ: ${state.catalogOffers} лотов${usdStr}` : `Рынок РФ${usdStr}`;
+      state.catalogOffers > 0 ? `LIVE РФ: ${state.catalogOffers} ЛОТОВ${usdStr}` : `РЫНОК РФ${usdStr}`;
   }
 
   const getSelected = () => state.selectedIds.map((id) => state.gpuMap.get(id)).filter(Boolean);
@@ -184,8 +186,8 @@
       return;
     }
     if (state.selectedIds.length >= MAX_COMPARE) {
-      el.limitHint.style.color = 'var(--neg)';
-      el.limitHint.textContent = 'Выбрано максимум 10 из 10 видеокарт! Ткни по любой выбранной ещё раз, чтобы убрать.';
+      el.limitHint.style.color = 'var(--flame)';
+      el.limitHint.textContent = 'ЛИМИТ 10 / 10 СЛОТОВ ЗАПОЛНЕН — ОТКЛЮЧИ ЛЮБОЙ ЧИП КЛИКОМ, ЧТОБЫ ДОБАВИТЬ НОВЫЙ';
       return;
     }
     state.selectedIds.push(id);
@@ -206,19 +208,19 @@
   function resetHint() {
     el.limitHint.style.color = '';
     el.limitHint.textContent =
-      'Кликни по любому чипсу выше или строке графика, чтобы сделать эту карту №1 (базой 100%)';
+      'НАЖМИ НА ЛЮБОЙ СЛОТ ВЫШЕ ИЛИ СТРОКУ ГРАФИКА, ЧТОБЫ СДЕЛАТЬ КАРТУ ЭТАЛОНОМ 100% (#01)';
   }
 
   function syncControlTabs() {
-    el.modeGroup.querySelectorAll('.pill-tab').forEach((b) => {
+    el.modeGroup.querySelectorAll('.seg-item').forEach((b) => {
       b.classList.toggle('active', b.dataset.mode === state.mode);
     });
-    el.refModeGroup.querySelectorAll('.pill-tab').forEach((b) => {
+    el.refModeGroup.querySelectorAll('.seg-item').forEach((b) => {
       b.classList.toggle('active', b.dataset.ref === state.refMode);
     });
   }
 
-  // ==================== КЛИКАБЕЛЬНЫЙ КАТАЛОГ ВСЕХ ВИДЕОКАРТ ====================
+  // ==================== МАТРИЦА РУЧНОГО ВЫБОРА ЧИПОВ ====================
   function renderCatalog() {
     const q = state.searchQuery.trim().toLowerCase();
     const tokens = q.split(/\s+/).filter(Boolean);
@@ -233,7 +235,7 @@
     });
 
     if (filtered.length === 0) {
-      el.catalogGrid.innerHTML = `<div style="grid-column: 1 / -1; padding:18px; text-align:center; color:var(--text-sec)">По запросу «${esc(state.searchQuery)}» ничего не найдено</div>`;
+      el.catalogGrid.innerHTML = `<div class="mono" style="grid-column: 1 / -1; padding:24px; text-align:center; color:var(--text-dim)">ПО ЗАПРОСУ «${esc(state.searchQuery)}» МОДЕЛЕЙ НЕ НАЙДЕНО</div>`;
       return;
     }
 
@@ -247,24 +249,21 @@
         return `
           <button
             type="button"
-            class="gpu-tile ${picked ? 'is-picked' : ''}"
+            class="gpu-tile b-${g.vendor} ${picked ? 'is-picked' : ''}"
             data-toggle="${g.id}"
             ${disabled ? 'disabled' : ''}
           >
             <div class="tile-top">
-              <div class="tile-name-wrap">
-                <span class="vendor-dot v-${g.vendor}"></span>
-                <span class="tile-name" title="${esc(g.name)}">${esc(shortName(g.name))}</span>
-              </div>
+              <span class="tile-name" title="${esc(g.name)}">${esc(shortName(g.name))}</span>
               ${
                 picked
-                  ? `<span class="tile-check">#${selIdx + 1}</span>`
-                  : `<span class="form-tag ${isLap ? 'is-lap' : ''}">${isLap ? 'Ноут' : 'ПК'}</span>`
+                  ? `<span class="slot-tag">#${pad2(selIdx + 1)}</span>`
+                  : `<span class="form-badge ${isLap ? 'is-lap' : ''}">${isLap ? 'LAPTOP' : 'ПК'}</span>`
               }
             </div>
             <div class="tile-bottom">
-              <span>${g.vram_gb} ГБ • ${g.year} г.</span>
-              <span class="mono">${isLap ? 'ноут ' : ''}${fmtRub(g.pricing.price)}</span>
+              <span>${g.vram_gb} ГБ • ${g.tdp_w} Вт • ${g.year}</span>
+              <span class="tile-rub">${isLap ? 'ноут ' : ''}${fmtRub(g.pricing.price)}</span>
             </div>
           </button>
         `;
@@ -272,9 +271,9 @@
       .join('');
   }
 
-  // ==================== ЧИПСЫ ВЫБРАННЫХ КАРТ ====================
+  // ==================== ДОК ВЫБРАННЫХ СЛОТОВ ====================
   function renderChips(gpus) {
-    el.slotCounterTop.textContent = `${gpus.length} / ${MAX_COMPARE}`;
+    el.slotCounterTop.innerHTML = `СЛОТЫ: <b>${pad2(gpus.length)}</b> / ${MAX_COMPARE}`;
     el.clearAllBtn.disabled = gpus.length === 0;
     el.selectedStrip.hidden = gpus.length === 0;
 
@@ -288,26 +287,25 @@
         const isBase = idx === 0 && state.refMode === 'first';
         const isLap = g.form_factor === 'laptop';
         return `
-          <div class="gpu-chip ${isBase ? 'is-base' : ''}">
-            <button class="chip-select" type="button" data-setbase="${g.id}" title="Сделать картой #1 (базой 100%)">
-              <span class="vendor-dot v-${g.vendor}"></span>
-              <span class="chip-num">${idx === 0 ? '★ #1' : `#${idx + 1}`}</span>
+          <div class="dock-slot ${isBase ? 'is-base' : ''}">
+            <button class="dock-main-btn" type="button" data-setbase="${g.id}" title="Назначить эталоном #01 (100%)">
+              <span class="dock-idx">${idx === 0 ? '★ #01' : `#${pad2(idx + 1)}`}</span>
               <span>${esc(shortName(g.name))}</span>
-              <span class="form-tag ${isLap ? 'is-lap' : ''}">${isLap ? 'Ноут' : 'ПК'}</span>
+              <span class="form-badge ${isLap ? 'is-lap' : ''}">${isLap ? 'LAPTOP' : 'ПК'}</span>
             </button>
-            <button class="chip-remove" type="button" data-remove="${g.id}" title="Убрать">×</button>
+            <button class="dock-del-btn" type="button" data-remove="${g.id}" title="Убрать из стенда">×</button>
           </div>
         `;
       })
       .join('');
   }
 
-  // ==================== ГЛАВНЫЙ БЛОК: ПРОЦЕНТЫ ====================
+  // ==================== БЛОК 01: ПРОЦЕНТЫ МОЩНОСТИ ====================
   function renderHeroPercent(gpus) {
     if (gpus.length === 1) {
       el.verdictHeadline.innerHTML =
         `Выбрана <span class="pct-pill">${esc(shortName(gpus[0].name))}</span>` +
-        `<span class="verdict-mult">— нажми ещё на 1–9 видеокарт выше для расчёта разницы в %</span>`;
+        `<span class="verdict-mult">// ВЫБЕРИ ЕЩЁ 1–9 КАРТ ВЫШЕ ДЛЯ РАСЧЁТА %</span>`;
     } else {
       const first = gpus[0];
       const second = gpus[1];
@@ -323,21 +321,21 @@
         el.verdictHeadline.innerHTML =
           `${esc(shortName(top.name))} мощнее ${esc(shortName(low.name))} на ` +
           `<span class="pct-pill">+${fmtNum(gain, 1)}%</span>` +
-          `<span class="verdict-mult">в ${fmtNum(mult, 2)}× раза</span>`;
+          `<span class="verdict-mult">[ ${fmtNum(mult, 2)}× БЫСТРЕЕ ]</span>`;
       } else if (s1 >= s2) {
         const gain = ((s1 - s2) / s2) * 100;
         const mult = s1 / s2;
         el.verdictHeadline.innerHTML =
           `${esc(shortName(first.name))} мощнее ${esc(shortName(second.name))} на ` +
           `<span class="pct-pill">+${fmtNum(gain, 1)}%</span>` +
-          `<span class="verdict-mult">в ${fmtNum(mult, 2)}× раза</span>`;
+          `<span class="verdict-mult">[ ${fmtNum(mult, 2)}× РАЗА ]</span>`;
       } else {
         const gain = ((s2 - s1) / s1) * 100;
         const behind = ((s1 - s2) / s2) * 100;
         el.verdictHeadline.innerHTML =
           `${esc(shortName(second.name))} мощнее ${esc(shortName(first.name))} на ` +
           `<span class="pct-pill">+${fmtNum(gain, 1)}%</span>` +
-          `<span class="verdict-mult">#1 слабее на ${fmtNum(behind, 1)}%</span>`;
+          `<span class="verdict-mult">[ #01 СЛАБЕЕ НА ${fmtNum(behind, 1)}% ]</span>`;
       }
     }
 
@@ -351,14 +349,14 @@
     const fpsKey = state.mode === '1080p' || state.mode === '4k' ? state.mode : '1440p';
 
     el.barsList.innerHTML = gpus
-      .map((g) => {
+      .map((g, idx) => {
         const score = g.perf[state.mode];
         const isBase = g.id === baseGpu.id;
         const relPct = ((score - baseScore) / baseScore) * 100;
         const widthPct = Math.max(4, (score / maxScore) * 100);
 
         let cls = 'base';
-        let pctText = 'База 100%';
+        let pctText = '100% БАЗА';
         if (!isBase) {
           if (relPct >= 0) {
             cls = 'pos';
@@ -372,15 +370,15 @@
         const isLap = g.form_factor === 'laptop';
         const pricePrefix = isLap ? 'ноут от ' : '';
         const fpsInfo =
-          state.mode === 'rt' ? `RT индекс ${score}` : `~${g.fps[fpsKey]} FPS (${fpsKey})`;
+          state.mode === 'rt' ? `RT ИНДЕКС: ${score}` : `~${g.fps[fpsKey]} FPS (${fpsKey})`;
 
         return `
-          <div class="bar-row ${isBase ? 'is-base-row' : ''}" data-rowbase="${g.id}" title="Нажми, чтобы сделать эталоном (100%)">
+          <div class="bar-row b-${g.vendor} ${isBase ? 'is-base-row' : ''}" data-rowbase="${g.id}" title="Нажми, чтобы назначить эталоном 100%">
             <div class="bar-title-wrap">
               <div class="bar-name-line">
-                <span class="vendor-dot v-${g.vendor}"></span>
+                <span class="rank-num">#${pad2(idx + 1)}</span>
                 <span class="bar-name">${esc(shortName(g.name))}</span>
-                <span class="form-tag ${isLap ? 'is-lap' : ''}">${isLap ? 'Ноутбук' : 'ПК'}</span>
+                <span class="form-badge ${isLap ? 'is-lap' : ''}">${isLap ? 'LAPTOP' : 'ПК'}</span>
               </div>
               <div class="bar-sub">${g.vram_gb} ГБ ${g.vram_type} • ${g.tdp_w} Вт • ${pricePrefix}${fmtRub(g.pricing.price)}</div>
             </div>
@@ -399,7 +397,7 @@
       .join('');
   }
 
-  // ==================== ЦЕНЫ В РОССИИ ====================
+  // ==================== БЛОК 02: ЦЕНЫ РФ ====================
   function renderPrices(gpus) {
     const fpsKey = state.mode === '1080p' || state.mode === '4k' ? state.mode : '1440p';
 
@@ -411,7 +409,7 @@
       , deskCards[0]);
       bestDeskId = best.id;
       const rpf = best.pricing.price / Math.max(1, best.fps[fpsKey]);
-      el.bestValueSummary.textContent = `Лучшая цена/FPS (ПК): ${shortName(best.name)} — ${fmtRub(rpf)} за 1 FPS`;
+      el.bestValueSummary.textContent = `★ ЛУЧШАЯ ОТДАЧА ₽/FPS (ПК): ${shortName(best.name)} — ${fmtRub(rpf)} / FPS`;
     } else {
       el.bestValueSummary.textContent = '';
     }
@@ -444,9 +442,9 @@
             <div class="pc-top">
               <div>
                 <div class="pc-name">${esc(shortName(g.name))}</div>
-                <div class="pc-source">${esc(p.source)}${p.live ? ` • ${p.offers_count} в наличии` : ''}</div>
+                <div class="pc-source">${esc(p.source)}${p.live ? ` • ${p.offers_count} ШТ.` : ''}</div>
               </div>
-              <span class="form-tag ${isLap ? 'is-lap' : ''}">${isLap ? 'Ноутбук' : 'Карта ПК'}</span>
+              <span class="form-badge ${isLap ? 'is-lap' : ''}">${isLap ? 'НОУТБУК' : 'КАРТА ПК'}</span>
             </div>
 
             <div>
@@ -454,8 +452,8 @@
               <div class="pc-meta mono">
                 ${
                   isLap
-                    ? `Цена ноутбука в РФ • ~${g.fps[fpsKey]} FPS (${fpsKey})`
-                    : `${fmtRub(rubPerFps)} за 1 FPS (${fpsKey})${isBest ? ' • ★ Выгодно' : ''}`
+                    ? `ЦЕНА НОУТБУКА В РФ • ~${g.fps[fpsKey]} FPS (${fpsKey})`
+                    : `${fmtRub(rubPerFps)} ЗА 1 FPS (${fpsKey})${isBest ? ' • ★ ЛИДЕР ВЫГОДЫ' : ''}`
                 }
               </div>
             </div>
@@ -463,8 +461,8 @@
             ${offersHtml}
 
             <div class="pc-links">
-              <a class="pc-link" href="${esc(p.avito_search)}" target="_blank" rel="noopener noreferrer">Авито ↗</a>
-              <a class="pc-link" href="${esc(p.dns_search)}" target="_blank" rel="noopener noreferrer">Поиск в РФ ↗</a>
+              <a class="pc-link" href="${esc(p.avito_search)}" target="_blank" rel="noopener noreferrer">АВИТО РФ ↗</a>
+              <a class="pc-link" href="${esc(p.dns_search)}" target="_blank" rel="noopener noreferrer">ПОИСК ЦЕН ↗</a>
             </div>
           </div>
         `;
@@ -472,82 +470,82 @@
       .join('');
   }
 
-  // ==================== ТАБЛИЦА ХАРАКТЕРИСТИК ====================
+  // ==================== БЛОК 03: СПЕЦИФИКАЦИИ ====================
   function renderSpecs(gpus) {
     const baseScore = gpus[0].perf[state.mode];
 
     const rows = [
       {
-        label: `Разница в % (${state.mode.toUpperCase()})`,
+        label: `ДЕЛЬТА МОЩНОСТИ (${state.mode.toUpperCase()})`,
         val: (g) => ((g.perf[state.mode] - baseScore) / baseScore) * 100,
-        fmt: (v, _, i) => (i === 0 ? '100% (База)' : `${v >= 0 ? '+' : ''}${fmtNum(v, 1)}%`),
+        fmt: (v, _, i) => (i === 0 ? '100% (БАЗА)' : `${v >= 0 ? '+' : ''}${fmtNum(v, 1)}%`),
         best: 'max',
       },
       {
-        label: 'Форм-фактор',
+        label: 'ФОРМ-ФАКТОР',
         val: (g) => g.form_factor,
-        fmt: (v) => (v === 'laptop' ? 'Ноутбук (Mobile)' : 'Десктоп (ПК)'),
+        fmt: (v) => (v === 'laptop' ? 'НОУТБУК (MOBILE)' : 'ДЕСКТОП (ПК)'),
       },
       {
-        label: 'FPS • 1080p / 1440p / 4K',
+        label: 'FPS (1080P / 1440P / 4K)',
         val: (g) => g.fps['1440p'],
         fmt: (_, g) => `${g.fps['1080p']} / ${g.fps['1440p']} / ${g.fps['4k']} FPS`,
         best: 'max',
       },
       {
-        label: 'Цена в РФ',
+        label: 'ЦЕНА В РФ',
         val: (g) => g.pricing.price,
         fmt: (v, g) => `${g.form_factor === 'laptop' ? 'ноут ' : ''}${fmtRub(v)}`,
       },
       {
-        label: 'Видеопамять',
+        label: 'ВИДЕОПАМЯТЬ',
         val: (g) => g.vram_gb,
         fmt: (v, g) => `${v} ГБ ${g.vram_type}`,
         best: 'max',
       },
       {
-        label: 'Шина и ПСП памяти',
+        label: 'ШИНА И ПСП',
         val: (g) => g.bandwidth_gbs,
         fmt: (v, g) => `${g.bus_bit} бит • ${fmtNum(v)} ГБ/с`,
         best: 'max',
       },
       {
-        label: 'Архитектура и техпроцесс',
+        label: 'АРХИТЕКТУРА / ТЕХПРОЦЕСС',
         val: (g) => g.process_nm,
         fmt: (v, g) => `${g.arch} (${v} нм)`,
         best: 'min',
       },
       {
-        label: 'Год выхода',
+        label: 'ГОД РЕЛИЗА',
         val: (g) => g.year,
         fmt: (v) => `${v} г.`,
         best: 'max',
       },
       {
-        label: 'Шейдерные ядра',
+        label: 'ШЕЙДЕРНЫЕ ЯДРА',
         val: (g) => g.cores,
         fmt: (v) => fmtNum(v),
         best: 'max',
       },
       {
-        label: 'Частота Boost / FP32',
+        label: 'BOOST / FP32',
         val: (g) => g.tflops_fp32,
         fmt: (v, g) => `${g.boost_mhz} МГц • ${fmtNum(v, 1)} TFLOPS`,
         best: 'max',
       },
       {
-        label: 'Апскейлер',
+        label: 'АПСКЕЙЛИНГ',
         val: (g) => g.upscaler,
         fmt: (v) => v,
       },
       {
-        label: 'Потребление (TDP / TGP)',
+        label: 'ЛИМИТ ПИТАНИЯ (TDP/TGP)',
         val: (g) => g.tdp_w,
         fmt: (v) => `${v} Вт`,
         best: 'min',
       },
       {
-        label: 'Интерфейс',
+        label: 'ШИНА ДАННЫХ',
         val: (g) => g.pcie,
         fmt: (v) => v,
       },
@@ -556,15 +554,13 @@
     const thead = `
       <thead>
         <tr>
-          <th>Параметр</th>
+          <th>ПАРАМЕТР</th>
           ${gpus
             .map(
               (g, i) => `
             <th>
-              <div style="display:flex; align-items:center; gap:6px">
-                <span class="vendor-dot v-${g.vendor}"></span>
-                <span>#${i + 1} ${esc(shortName(g.name))}</span>
-              </div>
+              <span class="mono" style="color:var(--text-muted); font-size:12px">#${pad2(i + 1)}</span>
+              <div>${esc(shortName(g.name))}</div>
             </th>`
             )
             .join('')}
@@ -665,28 +661,28 @@
       state.catalogExpanded = !state.catalogExpanded;
       el.catalogGrid.classList.toggle('expanded', state.catalogExpanded);
       el.toggleCatalogSizeBtn.textContent = state.catalogExpanded
-        ? 'Свернуть список ↑'
-        : 'Развернуть список ↓';
+        ? 'СВЕРНУТЬ БАЗУ ↑'
+        : 'РАЗВЕРНУТЬ БАЗУ ↓';
     });
 
     el.formFilters.addEventListener('click', (e) => {
-      const b = e.target.closest('.pill-tab');
+      const b = e.target.closest('.seg-item');
       if (!b) return;
       state.formFilter = b.dataset.form;
-      el.formFilters.querySelectorAll('.pill-tab').forEach((x) => x.classList.toggle('active', x === b));
+      el.formFilters.querySelectorAll('.seg-item').forEach((x) => x.classList.toggle('active', x === b));
       renderCatalog();
     });
 
     el.vendorFilters.addEventListener('click', (e) => {
-      const b = e.target.closest('.pill-tab');
+      const b = e.target.closest('.seg-item');
       if (!b) return;
       state.vendorFilter = b.dataset.vendor;
-      el.vendorFilters.querySelectorAll('.pill-tab').forEach((x) => x.classList.toggle('active', x === b));
+      el.vendorFilters.querySelectorAll('.seg-item').forEach((x) => x.classList.toggle('active', x === b));
       renderCatalog();
     });
 
     el.modeGroup.addEventListener('click', (e) => {
-      const b = e.target.closest('.pill-tab');
+      const b = e.target.closest('.seg-item');
       if (!b) return;
       state.mode = b.dataset.mode;
       syncControlTabs();
@@ -694,7 +690,7 @@
     });
 
     el.refModeGroup.addEventListener('click', (e) => {
-      const b = e.target.closest('.pill-tab');
+      const b = e.target.closest('.seg-item');
       if (!b) return;
       state.refMode = b.dataset.ref;
       syncControlTabs();
@@ -706,8 +702,8 @@
     el.copyLinkBtn.addEventListener('click', async () => {
       try {
         await navigator.clipboard.writeText(window.location.href);
-        el.copyLinkBtn.textContent = 'Скопировано';
-        setTimeout(() => (el.copyLinkBtn.textContent = 'Ссылка'), 1400);
+        el.copyLinkBtn.textContent = '✓ СКОПИРОВАНО';
+        setTimeout(() => (el.copyLinkBtn.textContent = '⎘ ССЫЛКА'), 1400);
       } catch (_) {}
     });
 

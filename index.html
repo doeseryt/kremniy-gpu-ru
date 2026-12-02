@@ -3,130 +3,138 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>КРЕМНИЙ — Сравнение видеокарт ПК и Ноутбуков в % и цены РФ</title>
+  <title>КРЕМНИЙ // СТЕНД — Сравнение видеокарт в % и цены РФ</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <!-- ВЕРХНЯЯ ПАНЕЛЬ СТЕНДА -->
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
-        <span class="brand-dot"></span>
-        <span class="brand-title">КРЕМНИЙ</span>
-        <span class="brand-sep">/</span>
-        <span class="brand-sub" id="dbCountSub">ПК и Ноутбуки • до 10 видеокарт</span>
+        <div class="brand-badge">GPU</div>
+        <div class="brand-text">
+          <div class="brand-title">КРЕМНИЙ <span class="slash">//</span> СТЕНД</div>
+          <div class="brand-sub mono" id="dbCountSub">178 ЧИПОВ • ПК И НОУТБУКИ • ДО 10 СЛОТОВ</div>
+        </div>
       </div>
 
       <div class="top-actions">
-        <span class="live-indicator" id="liveStatusText">Загрузка...</span>
-        <button class="ghost-btn" id="refreshPricesBtn" type="button">↻ Цены РФ</button>
-        <button class="ghost-btn" id="copyLinkBtn" type="button">Ссылка</button>
-        <button class="ghost-btn" id="themeToggleBtn" type="button" title="Сменить тему">◐</button>
+        <div class="telemetry-pill mono">
+          <span class="pulse-dot"></span>
+          <span id="liveStatusText">СИНХРОНИЗАЦИЯ РФ...</span>
+        </div>
+        <button class="hw-btn mono" id="refreshPricesBtn" type="button">↻ ЦЕНЫ РФ</button>
+        <button class="hw-btn mono" id="copyLinkBtn" type="button">⎘ ССЫЛКА</button>
+        <button class="hw-btn mono" id="themeToggleBtn" type="button" title="Переключить тему">◐</button>
       </div>
     </div>
   </header>
 
-  <main class="container">
-    <!-- ПАНЕЛЬ РУЧНОГО ВЫБОРА ВИДЕОКАРТ (БЕЗ ПРЕСЕТОВ — ПРОСТО ТЫКАЙ В СПИСКЕ) -->
-    <section class="picker-card">
-      <div class="picker-top-row">
-        <div class="search-input-box">
-          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="11" cy="11" r="8"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          </svg>
+  <main class="shell">
+    <!-- СЕЛЕКТОР ЧИПОВ (БЕЗ ПРЕСЕТОВ — ЧИСТЫЙ РУЧНОЙ ВЫБОР) -->
+    <section class="deck-panel">
+      <div class="deck-header">
+        <div class="search-field">
+          <span class="search-tag mono">ПОИСК</span>
           <input
             type="text"
             id="gpuSearchInput"
             class="search-input"
-            placeholder="Фильтр по названию: 4060, 3050, 1650, 5070, 9070, 780M, 580..."
+            placeholder="Введи модель или выбирай кликом ниже: 5070, 4060, 3050, 1650, 9070, 780M..."
             autocomplete="off"
           />
-          <button class="clear-search-btn" id="clearSearchBtn" type="button" hidden title="Очистить поиск">×</button>
+          <button class="clear-x mono" id="clearSearchBtn" type="button" hidden>×</button>
         </div>
 
-        <div class="picker-counter-wrap">
-          <span class="slot-badge mono" id="slotCounterTop">0 / 10</span>
-          <button class="ghost-btn" id="clearAllBtn" type="button" disabled>Сбросить</button>
+        <div class="slot-readout">
+          <div class="slot-counter mono" id="slotCounterTop">СЛОТЫ: <b>00</b> / 10</div>
+          <button class="hw-btn danger mono" id="clearAllBtn" type="button" disabled>СБРОС</button>
         </div>
       </div>
 
-      <div class="filters-bar">
-        <div class="pill-tabs" id="formFilters">
-          <button class="pill-tab active" data-form="ALL" type="button">Все</button>
-          <button class="pill-tab" data-form="desktop" type="button">ПК</button>
-          <button class="pill-tab" data-form="laptop" type="button">Ноутбуки</button>
+      <div class="deck-filters">
+        <div class="seg-bar mono" id="formFilters">
+          <button class="seg-item active" data-form="ALL" type="button">ВСЕ</button>
+          <button class="seg-item" data-form="desktop" type="button">ДЕСКТОП (ПК)</button>
+          <button class="seg-item" data-form="laptop" type="button">НОУТБУКИ</button>
         </div>
 
-        <div class="pill-tabs" id="vendorFilters">
-          <button class="pill-tab active" data-vendor="ALL" type="button">Все бренды</button>
-          <button class="pill-tab" data-vendor="NVIDIA" type="button">NVIDIA</button>
-          <button class="pill-tab" data-vendor="AMD" type="button">AMD</button>
-          <button class="pill-tab" data-vendor="Intel" type="button">Intel</button>
+        <div class="seg-bar mono" id="vendorFilters">
+          <button class="seg-item active" data-vendor="ALL" type="button">ВСЕ БРЕНДЫ</button>
+          <button class="seg-item v-btn-nv" data-vendor="NVIDIA" type="button">NVIDIA</button>
+          <button class="seg-item v-btn-amd" data-vendor="AMD" type="button">AMD</button>
+          <button class="seg-item v-btn-intel" data-vendor="Intel" type="button">INTEL</button>
         </div>
 
-        <button class="ghost-btn" id="toggleCatalogSizeBtn" type="button">Развернуть список ↓</button>
+        <button class="hw-btn mono" id="toggleCatalogSizeBtn" type="button">РАЗВЕРНУТЬ БАЗУ ↓</button>
       </div>
 
-      <!-- КЛИКАБЕЛЬНАЯ СЕТКА ВСЕХ ВИДЕОКАРТ: ТЫКАЙ ЧТОБЫ ДОБАВИТЬ/УБРАТЬ -->
+      <!-- КЛИКАБЕЛЬНАЯ МАТРИЦА ЧИПОВ -->
       <div class="catalog-grid" id="catalogGrid"></div>
 
-      <!-- ВЫБРАННЫЕ КАРТОЧКИ -->
-      <div class="selected-strip" id="selectedStrip" hidden>
-        <div class="chips-row" id="chipsRow"></div>
-        <div class="hint-line" id="limitHint">Кликни по чипсу выше, чтобы сделать эту видеокарту №1 (базой 100%)</div>
+      <!-- ДОК АКТИВНЫХ СЛОТОВ -->
+      <div class="active-dock" id="selectedStrip" hidden>
+        <div class="dock-chips" id="chipsRow"></div>
+        <div class="dock-hint mono" id="limitHint">НАЖМИ НА СЛОТ ИЛИ СТРОКУ ГРАФИКА, ЧТОБЫ НАЗНАЧИТЬ ЭТАЛОН 100% (#01)</div>
       </div>
     </section>
 
-    <!-- ПУСТОЕ СОСТОЯНИЕ ПОКА НИЧЕГО НЕ ВЫБРАНО -->
-    <section class="empty-state card" id="emptyState">
-      <div class="empty-title">Выбери видеокарты выше (от 2 до 10 штук)</div>
-      <div class="empty-sub">Просто нажимай на нужные модели ПК или ноутбуков в списке — сравнение в процентах, живые цены РФ и характеристики появятся сразу.</div>
+    <!-- СТАРТОВЫЙ ЭКРАН ДО ВЫБОРА КАРТ -->
+    <section class="standby-panel" id="emptyState">
+      <div class="standby-code mono">[ СТЕНД ГОТОВ К ЗАМЕРУ • ВЫБЕРИ ОТ 2 ДО 10 ВИДЕОКАРТ ]</div>
+      <div class="standby-title">Кликай по нужным видеокартам в матрице выше</div>
+      <div class="standby-desc">Сравнивай любые десктопные и ноутбучные чипы 2016–2026 годов: первым блоком сразу выводится точный % превосходства, ниже — живые рублёвые цены РФ и полный разбор кремния.</div>
     </section>
 
-    <!-- РЕЗУЛЬТАТЫ СРАВНЕНИЯ -->
+    <!-- РЕЗУЛЬТАТЫ ТЕЛЕМЕТРИИ -->
     <div id="resultsWrap" class="results-stack" hidden>
-      <!-- 1. ГЛАВНЫЙ БЛОК: ПРОЦЕНТЫ МОЩНОСТИ -->
-      <section class="card hero-card">
-        <div class="hero-top">
-          <h1 class="verdict-headline" id="verdictHeadline"></h1>
-
-          <div class="hero-controls">
-            <div class="pill-tabs" id="modeGroup">
-              <button class="pill-tab" data-mode="1080p" type="button">1080p</button>
-              <button class="pill-tab active" data-mode="1440p" type="button">1440p</button>
-              <button class="pill-tab" data-mode="4k" type="button">4K</button>
-              <button class="pill-tab" data-mode="rt" type="button">Лучи RT</button>
+      <!-- БЛОК 01: ГЛАВНОЕ — ПРОЦЕНТЫ МОЩНОСТИ -->
+      <section class="bench-panel hero-panel">
+        <div class="panel-bar">
+          <div class="panel-label mono"><span class="idx-box">01</span> ОТНОСИТЕЛЬНАЯ МОЩНОСТЬ В ПРОЦЕНТАХ (%)</div>
+          <div class="bench-switches">
+            <div class="seg-bar mono" id="modeGroup">
+              <button class="seg-item" data-mode="1080p" type="button">1080P</button>
+              <button class="seg-item active" data-mode="1440p" type="button">1440P</button>
+              <button class="seg-item" data-mode="4k" type="button">4K UHD</button>
+              <button class="seg-item" data-mode="rt" type="button">RAY TRACING</button>
             </div>
 
-            <div class="pill-tabs" id="refModeGroup">
-              <button class="pill-tab active" data-ref="first" type="button">От #1</button>
-              <button class="pill-tab" data-ref="weakest" type="button">От слабейшей</button>
+            <div class="seg-bar mono" id="refModeGroup">
+              <button class="seg-item active" data-ref="first" type="button">ОТ #01</button>
+              <button class="seg-item" data-ref="weakest" type="button">ОТ МИН.</button>
             </div>
           </div>
+        </div>
+
+        <div class="verdict-stage">
+          <h1 class="verdict-headline" id="verdictHeadline"></h1>
         </div>
 
         <div class="bars-list" id="barsList"></div>
       </section>
 
-      <!-- 2. БЛОК ЦЕН В РОССИЙСКИХ РЕАЛИЯХ -->
-      <section class="card">
-        <div class="section-header">
-          <h2>Цены в России</h2>
-          <span class="section-sub mono" id="bestValueSummary"></span>
+      <!-- БЛОК 02: РОССИЙСКИЙ РЫНОК -->
+      <section class="bench-panel">
+        <div class="panel-bar">
+          <div class="panel-label mono"><span class="idx-box">02</span> ЦЕНЫ В РОССИЙСКИХ РЕАЛИЯХ (РОЗНИЦА РФ / АВИТО)</div>
+          <div class="best-val-banner mono" id="bestValueSummary"></div>
         </div>
         <div class="prices-grid" id="pricesGrid"></div>
       </section>
 
-      <!-- 3. БЛОК ХАРАКТЕРИСТИК -->
-      <section class="card">
-        <div class="section-header">
-          <h2>Характеристики видеокарт</h2>
-          <label class="clean-toggle">
+      <!-- БЛОК 03: СПЕЦИФИКАЦИИ КРЕМНИЯ -->
+      <section class="bench-panel">
+        <div class="panel-bar">
+          <div class="panel-label mono"><span class="idx-box">03</span> ТЕХНИЧЕСКАЯ МАТРИЦА ХАРАКТЕРИСТИК</div>
+          <label class="diff-switch mono">
             <input type="checkbox" id="onlyDiffToggle" />
-            <span>Только отличия</span>
+            <span>СКРЫТЬ ОДИНАКОВЫЕ</span>
           </label>
         </div>
         <div class="table-wrap">
@@ -136,8 +144,8 @@
     </div>
   </main>
 
-  <footer class="footer">
-    КРЕМНИЙ • База 2016–2026 (ПК и Ноутбуки) • Живой парсинг розницы РФ + ориентиры вторички (Авито)
+  <footer class="footer mono">
+    КРЕМНИЙ // СТЕНД • 2016–2026 ДЕСКТОП И МОБИЛЬНАЯ ГРАФИКА • ЖИВОЙ ПАРСИНГ ЦЕН РФ
   </footer>
 
   <script src="./app.js"></script>
