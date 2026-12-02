@@ -3,79 +3,96 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>КРЕМНИЙ // Сравнение видеокарт в процентах и цены РФ (до 10 шт.)</title>
+  <title>КРЕМНИЙ — Сравнение видеокарт ПК и Ноутбуков в % и цены РФ</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <!-- ВЕРХНЯЯ ПАНЕЛЬ ТЕЛЕМЕТРИИ -->
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
-        <div class="brand-mark">GPU</div>
-        <div>
-          <div class="brand-title">КРЕМНИЙ // СТЕНД РФ</div>
-          <div class="brand-sub">Сравнение до 10 видеокарт • % разницы мощности • живые цены РФ</div>
-        </div>
+        <span class="brand-dot"></span>
+        <span class="brand-title">КРЕМНИЙ</span>
+        <span class="brand-sep">/</span>
+        <span class="brand-sub" id="dbCountSub">ПК и Ноутбуки • до 10 видеокарт</span>
       </div>
 
-      <div class="telemetry-strip">
-        <div class="status-pill" id="liveStatusPill">
-          <span class="pulse-dot"></span>
-          <span id="liveStatusText">Загрузка каталога РФ...</span>
-        </div>
-        <div class="status-pill" id="cbrPill">ЦБ РФ: — ₽/$</div>
-        <button class="btn" id="refreshPricesBtn" type="button" title="Спарсить свежие цены из российской розницы прямо сейчас">
-          ↻ Обновить цены РФ
-        </button>
-        <button class="btn" id="copyLinkBtn" type="button" title="Скопировать ссылку на текущую подборку">
-          ⎘ Ссылка
-        </button>
-        <button class="btn" id="themeToggleBtn" type="button" title="Переключить тему (Тёмная / Инженерная светлая)">
-          ◐ Тема
-        </button>
+      <div class="top-actions">
+        <span class="live-indicator" id="liveStatusText" title="Живой парсинг цен российской розницы + ориентиры Авито">Загрузка...</span>
+        <button class="ghost-btn" id="refreshPricesBtn" type="button">↻ Цены РФ</button>
+        <button class="ghost-btn" id="copyLinkBtn" type="button">Ссылка</button>
+        <button class="ghost-btn" id="themeToggleBtn" type="button" title="Сменить тему">◐</button>
       </div>
     </div>
   </header>
 
-  <main class="shell">
-    <!-- БЛОК №1 (САМЫЙ ПЕРВЫЙ И ГЛАВНЫЙ): ПРОЦЕНТЫ МОЩНОСТИ -->
-    <section class="panel" id="percentSection">
-      <div class="panel-head">
-        <div class="section-tag">
-          <span class="section-num">01</span>
-          <span>ГЛАВНОЕ: НАСКОЛЬКО МОЩНЕЕ В ПРОЦЕНТАХ (%)</span>
+  <main class="container">
+    <!-- КОМПАКТНЫЙ ПОИСК И ВЫБРАННЫЕ КАРТЫ (ДО 10 ШТ.) -->
+    <section class="picker-card">
+      <div class="search-wrap" id="searchWrap">
+        <div class="search-input-box">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="text"
+            id="gpuSearchInput"
+            class="search-input"
+            placeholder="Добавить видеокарту (ПК или Ноутбук): RTX 4060 Laptop, GTX 1650, RX 9070 XT, 780M..."
+            autocomplete="off"
+          />
+          <span class="slot-badge mono" id="slotCounterTop">4 / 10</span>
         </div>
-        <div class="mono" style="font-size:12px; color:var(--text-dim)" id="slotCounterTop">
-          Выбрано: 0 / 10
+
+        <div class="dropdown" id="gpuDropdown"></div>
+      </div>
+
+      <div class="filters-bar">
+        <div class="pill-tabs" id="formFilters">
+          <button class="pill-tab active" data-form="ALL" type="button">Все</button>
+          <button class="pill-tab" data-form="desktop" type="button">ПК</button>
+          <button class="pill-tab" data-form="laptop" type="button">Ноутбуки</button>
+        </div>
+
+        <div class="pill-tabs" id="vendorFilters">
+          <button class="pill-tab active" data-vendor="ALL" type="button">Все бренды</button>
+          <button class="pill-tab" data-vendor="NVIDIA" type="button">NVIDIA</button>
+          <button class="pill-tab" data-vendor="AMD" type="button">AMD</button>
+          <button class="pill-tab" data-vendor="Intel" type="button">Intel</button>
+        </div>
+
+        <div class="presets-inline">
+          <button class="text-preset" data-preset="pc2026" type="button">ПК 2026</button>
+          <button class="text-preset" data-preset="laptops" type="button">Ноутбуки</button>
+          <button class="text-preset" data-preset="pc_vs_lap" type="button">ПК vs Ноутбук</button>
+          <button class="text-preset" data-preset="legends" type="button">С 2017 года</button>
+          <button class="text-preset accent" data-preset="max10" type="button">10 карт</button>
         </div>
       </div>
 
-      <div class="hero-verdict">
-        <div class="verdict-kicker" id="verdictKicker">ПРЯМОЕ ПРОЦЕНТНОЕ СРАВНЕНИЕ ПРОИЗВОДИТЕЛЬНОСТИ</div>
-        <h1 class="verdict-headline" id="verdictHeadline">Загружаем стенд...</h1>
-        <div class="verdict-pills" id="verdictPills"></div>
-      </div>
+      <div class="chips-row" id="chipsRow"></div>
+      <div class="hint-line" id="limitHint">Нажмите на любую выбранную карточку выше, чтобы сделать её эталоном (100%)</div>
+    </section>
 
-      <div class="mode-toolbar">
-        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
-          <span class="mono" style="font-size:12px; color:var(--text-dim);">СЦЕНАРИЙ:</span>
-          <div class="seg-group" id="modeGroup">
-            <button class="seg-btn" data-mode="1080p" type="button">1080p Full HD</button>
-            <button class="seg-btn active" data-mode="1440p" type="button">1440p QHD</button>
-            <button class="seg-btn" data-mode="4k" type="button">4K Ultra</button>
-            <button class="seg-btn" data-mode="rt" type="button">Ray Tracing (Лучи)</button>
-            <button class="seg-btn" data-mode="work" type="button">Рендер / ИИ</button>
+    <!-- ПЕРВЫЙ И ГЛАВНЫЙ БЛОК: ПРОЦЕНТЫ МОЩНОСТИ -->
+    <section class="card hero-card">
+      <div class="hero-top">
+        <h1 class="verdict-headline" id="verdictHeadline">Загрузка сравнения...</h1>
+
+        <div class="hero-controls">
+          <div class="pill-tabs" id="modeGroup">
+            <button class="pill-tab" data-mode="1080p" type="button">1080p</button>
+            <button class="pill-tab active" data-mode="1440p" type="button">1440p</button>
+            <button class="pill-tab" data-mode="4k" type="button">4K</button>
+            <button class="pill-tab" data-mode="rt" type="button">Лучи RT</button>
           </div>
-        </div>
 
-        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
-          <span class="mono" style="font-size:12px; color:var(--text-dim);">БАЗА 100%:</span>
-          <div class="seg-group" id="refModeGroup">
-            <button class="seg-btn active" data-ref="first" type="button">От Карты №1</button>
-            <button class="seg-btn" data-ref="weakest" type="button">От самой слабой</button>
+          <div class="pill-tabs" id="refModeGroup">
+            <button class="pill-tab active" data-ref="first" type="button">От #1</button>
+            <button class="pill-tab" data-ref="weakest" type="button">От слабейшей</button>
           </div>
         </div>
       </div>
@@ -83,96 +100,32 @@
       <div class="bars-list" id="barsList"></div>
     </section>
 
-    <!-- ПАНЕЛЬ УПРАВЛЕНИЯ СЛОТАМИ (МАКСИМУМ 10 ШТ.) -->
-    <section class="panel">
-      <div class="panel-head">
-        <div class="section-tag">
-          <span class="section-num">СЛОТЫ</span>
-          <span>ВЫБОР ВИДЕОКАРТ ДЛЯ СРАВНЕНИЯ (МАКСИМУМ 10 ШТУК)</span>
-        </div>
-        <div style="display:flex; gap:8px; align-items:center;">
-          <span class="mono" id="limitHint" style="font-size:12px; color:var(--text-dim);">Нажмите на «Сделать №1», чтобы сменить эталон</span>
-          <button class="btn" id="clearAllBtn" type="button">Сбросить до 2</button>
-        </div>
+    <!-- БЛОК ЦЕН В РОССИЙСКИХ РЕАЛИЯХ -->
+    <section class="card">
+      <div class="section-header">
+        <h2>Цены в России</h2>
+        <span class="section-sub mono" id="bestValueSummary"></span>
       </div>
-
-      <div class="selector-body">
-        <div class="controls-row">
-          <div class="search-wrap" id="searchWrap">
-            <div class="search-box">
-              <span class="search-prefix">+ GPU</span>
-              <input
-                type="text"
-                id="gpuSearchInput"
-                class="search-input"
-                placeholder="Поиск видеокарты: RTX 5070, RX 9070 XT, RTX 4060, GTX 1060, Arc B580..."
-                autocomplete="off"
-              />
-              <div class="vendor-filters" id="vendorFilters">
-                <button class="vf-btn active" data-vendor="ALL" type="button">ВСЕ</button>
-                <button class="vf-btn" data-vendor="NVIDIA" type="button">NVIDIA</button>
-                <button class="vf-btn" data-vendor="AMD" type="button">AMD</button>
-                <button class="vf-btn" data-vendor="Intel" type="button">INTEL</button>
-              </div>
-            </div>
-            <div class="dropdown" id="gpuDropdown"></div>
-          </div>
-
-          <div class="presets-row">
-            <span class="preset-label">НАБОРЫ:</span>
-            <button class="btn" data-preset="narod" type="button">Народные 2026</button>
-            <button class="btn" data-preset="mid2k" type="button">Битва 2K (RTX 50 vs RX 9000)</button>
-            <button class="btn" data-preset="upgrade" type="button">Апгрейд со старых</button>
-            <button class="btn btn-accent" data-preset="max10" type="button">Загрузить 10 карт (MAX)</button>
-          </div>
-        </div>
-
-        <div class="slots-grid" id="slotsGrid"></div>
-      </div>
-    </section>
-
-    <!-- БЛОК №2: ЖИВЫЕ ЦЕНЫ В РОССИЙСКИХ РЕАЛИЯХ И ЦЕНА ЗА 1% МОЩНОСТИ -->
-    <section class="panel">
-      <div class="panel-head">
-        <div class="section-tag">
-          <span class="section-num">02</span>
-          <span>ЦЕНЫ В РОССИЙСКИХ РЕАЛИЯХ (ОНЛАЙН-ПАРСИНГ РОЗНИЦЫ РФ + ВТОРИЧКА АВИТО)</span>
-        </div>
-        <div class="mono" style="font-size:12px; color:var(--text-dim)" id="bestValueSummary">
-          Расчёт цены за 1 кадр (₽ / FPS)...
-        </div>
-      </div>
-
       <div class="prices-grid" id="pricesGrid"></div>
     </section>
 
-    <!-- БЛОК №3: ПОЛНЫЕ ТЕХНИЧЕСКИЕ ХАРАКТЕРИСТИКИ ВИДЕОКАРТ -->
-    <section class="panel">
-      <div class="panel-head">
-        <div class="section-tag">
-          <span class="section-num">03</span>
-          <span>ПОЛНЫЕ ДАННЫЕ И ХАРАКТЕРИСТИКИ ВИДЕОКАРТ</span>
-        </div>
-        <div style="display:flex; gap:8px; align-items:center;">
-          <label class="mono" style="font-size:12px; color:var(--text-dim); display:flex; align-items:center; gap:6px; cursor:pointer;">
-            <input type="checkbox" id="highlightBestToggle" checked />
-            Подсвечивать лидера в строке
-          </label>
-          <label class="mono" style="font-size:12px; color:var(--text-dim); display:flex; align-items:center; gap:6px; cursor:pointer;">
-            <input type="checkbox" id="onlyDiffToggle" />
-            Скрыть одинаковые строки
-          </label>
-        </div>
+    <!-- БЛОК ХАРАКТЕРИСТИК -->
+    <section class="card">
+      <div class="section-header">
+        <h2>Характеристики видеокарт</h2>
+        <label class="clean-toggle">
+          <input type="checkbox" id="onlyDiffToggle" />
+          <span>Только отличия</span>
+        </label>
       </div>
-
-      <div class="matrix-scroll">
+      <div class="table-wrap">
         <table class="spec-table" id="specTable"></table>
       </div>
     </section>
   </main>
 
-  <footer class="footer-note">
-    КРЕМНИЙ // СТЕНД СРАВНЕНИЯ ВИДЕОКАРТ • Максимум 10 карт одновременно • Живой парсинг цен российской розницы (CompDay Москва) + курс ЦБ РФ + ориентиры вторичного рынка РФ для снятых с производства моделей.
+  <footer class="footer">
+    КРЕМНИЙ • База 2016–2026 (ПК и Ноутбуки) • Живой парсинг розницы РФ + ориентиры вторички (Авито)
   </footer>
 
   <script src="./app.js"></script>

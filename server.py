@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Сервер сайта сравнения видеокарт (до 10 штук одновременно)
-с онлайн-парсингом цен в рублях (розница РФ + курс ЦБ РФ + ориентиры вторички РФ).
+Сервер сайта сравнения видеокарт (ПК и Ноутбуки, до 10 штук одновременно)
+с онлайн-парсингом цен в рублях (видеокарты РФ + ноутбуки РФ + курс ЦБ РФ).
 """
 
 import html
@@ -20,12 +20,13 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from gpu_data import GPUS, GPU_BY_ID
 
 STATIC_DIR = os.path.dirname(os.path.abspath(__file__))
-CACHE_TTL_SECONDS = 600  # 10 минут кэша живого каталога
+CACHE_TTL_SECONDS = 600
 
 _price_lock = threading.Lock()
 _catalog_cache = {
     "fetched_at": 0.0,
     "items": [],
+    "laptop_items": [],
     "cbr": {"usd": 83.0, "cny": 12.4, "date": ""},
     "error": None,
 }
@@ -36,7 +37,7 @@ USER_AGENT = (
 )
 
 
-def _http_get(url: str, timeout: float = 7.0) -> str:
+def _http_get(url: str, timeout: float = 8.0) -> str:
     ctx = ssl.create_default_context()
     req = urllib.request.Request(
         url,
@@ -50,8 +51,7 @@ def _http_get(url: str, timeout: float = 7.0) -> str:
         return resp.read().decode("utf-8", "ignore")
 
 
-def _parse_compday_items(raw_html: str) -> list[dict]:
-    """Извлекает реальные карточки видеокарт из каталога/поиска CompDay (РФ)."""
+def _parse_compday_gpus(raw_html: str) -> list[dict]:
     pattern = re.compile(
         r'<div class="item[^"]*"[^>]*>\s*'
         r'<a href="(/komplektuyuszie/videokarty/\d+\.htm)"\s+class="name"[^>]*>([^<]+)</a>.*?'
@@ -60,30 +60,56 @@ def _parse_compday_items(raw_html: str) -> list[dict]:
         re.S,
     )
     results = []
-    seen_urls = set()
+    seen = set()
     for href, raw_name, img_src, raw_price in pattern.findall(raw_html):
-        if href in seen_urls:
+        if href in seen:
             continue
-        seen_urls.add(href)
+        seen.add(href)
         digits = re.sub(r"\D", "", raw_price)
         if not digits:
             continue
         price = int(digits)
         if price < 1500:
             continue
-        clean_name = html.unescape(raw_name).strip()
-        full_url = "https://www.compday.ru" + href
-        full_img = (
-            img_src
-            if img_src.startswith("http")
-            else "https://www.compday.ru" + img_src
+        results.append(
+            {
+                "title": html.unescape(raw_name).strip(),
+                "search_text": html.unescape(raw_name).strip(),
+                "price": price,
+                "url": "https://www.compday.ru" + href,
+            }
         )
+    return results
+
+
+def _parse_compday_laptops(raw_html: str) -> list[dict]:
+    pattern = re.compile(
+        r'<div class="item[^"]*"[^>]*>\s*'
+        r'<a href="(/noutbuki-i-akssesuary/noutbuki/\d+\.htm)"\s+class="name"[^>]*>([^<]+)</a>.*?'
+        r'<span class="description">(.*?)</span>.*?'
+        r'<b class="actual price"[^>]*>([\d\s\xa0]+)</b>',
+        re.S,
+    )
+    results = []
+    seen = set()
+    for href, raw_name, raw_desc, raw_price in pattern.findall(raw_html):
+        if href in seen:
+            continue
+        seen.add(href)
+        digits = re.sub(r"\D", "", raw_price)
+        if not digits:
+            continue
+        price = int(digits)
+        if price < 15000:
+            continue
+        clean_name = html.unescape(raw_name).strip()
+        clean_desc = html.unescape(re.sub(r"<[^>]+>", " ", raw_desc)).strip()
         results.append(
             {
                 "title": clean_name,
+                "search_text": f"{clean_name} {clean_desc}",
                 "price": price,
-                "url": full_url,
-                "image": full_img,
+                "url": "https://www.compday.ru" + href,
             }
         )
     return results
@@ -113,18 +139,27 @@ def refresh_live_catalog(force: bool = False) -> dict:
             return _catalog_cache
 
     items = []
+    laptop_items = []
     err_msg = None
     try:
         cat_html = _http_get("https://www.compday.ru/komplektuyuszie/videokarty/", timeout=8.0)
-        items = _parse_compday_items(cat_html)
+        items = _parse_compday_gpus(cat_html)
     except Exception as exc:
         err_msg = str(exc)
+
+    try:
+        lap_html = _http_get("https://www.compday.ru/noutbuki/", timeout=8.0)
+        laptop_items = _parse_compday_laptops(lap_html)
+    except Exception:
+        pass
 
     cbr = _fetch_cbr_rates()
 
     with _price_lock:
         if items or not _catalog_cache["items"]:
             _catalog_cache["items"] = items
+        if laptop_items or not _catalog_cache["laptop_items"]:
+            _catalog_cache["laptop_items"] = laptop_items
         _catalog_cache["cbr"] = cbr
         _catalog_cache["fetched_at"] = time.time()
         _catalog_cache["error"] = err_msg
@@ -144,17 +179,27 @@ def _has_token(text_low: str, token: str) -> bool:
     if t == "gre":
         return bool(re.search(r"(?:\bgre\b|\d{4}gre)", text_low))
     if t.isdigit():
-        return bool(re.search(rf"(?<!\d){re.escape(t)}(?!\d)", text_low))
+        return bool(re.search(rf"(?<![\dx×]){re.escape(t)}(?![\dx×])", text_low))
     return t in text_low
 
 
-def _matches_gpu(title: str, rules: dict) -> bool:
-    low = title.lower()
-    # Отсекаем серверные/проф карты Quadro / Radeon PRO / Tesla
-    if any(bad in low for bad in ("quadro", "radeon pro", "ai pro", "tesla", "a100", "h100")):
+def _matches_gpu(search_text: str, rules: dict) -> bool:
+    low = search_text.lower()
+    form = rules.get("form", "desktop")
+
+    if form == "desktop":
+        if any(bad in low for bad in ("quadro", "radeon pro", "ai pro", "tesla", "a100", "h100")):
+            return False
+    else:
+        # Для ноутбуков проверяем, что это не совпадение со случайным артикулом процессора без упоминания видеочипа
+        if not any(gword in low for gword in ("geforce", "rtx", "gtx", "radeon", "arc ", "iris", "mx")):
+            return False
+
+    must_list = rules.get("must", [])
+    if not must_list:
         return False
 
-    for token in rules.get("must", []):
+    for token in must_list:
         if not _has_token(low, token):
             return False
 
@@ -164,78 +209,94 @@ def _matches_gpu(title: str, rules: dict) -> bool:
 
     vram = rules.get("vram")
     if vram is not None:
-        vram_ok = bool(
-            re.search(
-                rf"(?<!\d){vram}\s*(?:gb|гб|g\b|гд)",
-                low,
+        if form == "desktop":
+            vram_ok = bool(
+                re.search(rf"(?<!\d){vram}\s*(?:gb|гб|g\b|гд)", low)
+                or re.search(rf"[-/o]{vram}g\b", low)
             )
-            or re.search(rf"[-/o]{vram}g\b", low)
-        )
-        if not vram_ok:
-            return False
+            if not vram_ok:
+                return False
+        else:
+            # В ноутбуках видеопамять часто указывается в МБ (6144 МБ, 8192 МБ, 4096 МБ)
+            # Для iGPU (выделяется из ОЗУ) строгий фильтр МБ не требуется
+            is_igpu = any(x in must_list for x in ("8060s", "890m", "880m", "780m", "760m", "680m", "vega 8", "140v", "iris xe"))
+            if not is_igpu:
+                vram_mb = vram * 1024
+                vram_ok = bool(
+                    re.search(rf"(?<!\d){vram_mb}\s*(?:mb|мб)", low)
+                    or re.search(rf"geforce[^\n,]*?(?<!\d){vram}\s*(?:gb|гб)", low)
+                    or re.search(rf"radeon[^\n,]*?(?<!\d){vram}\s*(?:gb|гб)", low)
+                )
+                if not vram_ok:
+                    return False
 
     return True
 
 
 def build_price_info(gpu: dict, catalog: dict) -> dict:
-    matched = [
-        item for item in catalog["items"] if _matches_gpu(item["title"], gpu["match_rules"])
-    ]
+    form = gpu.get("form_factor", "desktop")
+    pool = catalog["laptop_items"] if form == "laptop" else catalog["items"]
+    matched = [item for item in pool if _matches_gpu(item["search_text"], gpu["match_rules"])]
     matched.sort(key=lambda x: x["price"])
 
-    usd_rate = catalog["cbr"]["usd"]
-    msrp_rub_raw = round(gpu["msrp_usd"] * usd_rate)
+    clean_gpu_query = re.sub(r"\s*\([^)]*\)", "", gpu["name"]).replace(" Laptop", "").replace(" Mobile", "")
+    if form == "laptop":
+        avito_url = (
+            "https://www.avito.ru/all/noutbuki?q="
+            + urllib.parse.quote(f"ноутбук {clean_gpu_query}")
+        )
+        search_url = (
+            "https://yandex.ru/search/?text="
+            + urllib.parse.quote(f"купить ноутбук с {clean_gpu_query} цена руб")
+        )
+    else:
+        avito_url = (
+            "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q="
+            + urllib.parse.quote(clean_gpu_query)
+        )
+        search_url = (
+            "https://yandex.ru/search/?text="
+            + urllib.parse.quote(f"купить видеокарту {clean_gpu_query} цена руб")
+        )
 
     if matched:
         prices = [m["price"] for m in matched]
         min_p = prices[0]
         med_p = int(round(statistics.median(prices)))
-        max_p = prices[-1]
         clean_offers = []
-        for m in matched[:6]:
-            short_title = re.sub(r"^Видеокарта\s+(?:NVIDIA\s+|AMD\s+|Intel\s+)?", "", m["title"], flags=re.I)
+        for m in matched[:4]:
+            short_t = re.sub(r"^Видеокарта\s+(?:NVIDIA\s+|AMD\s+|Intel\s+)?", "", m["title"], flags=re.I)
+            short_t = re.sub(r"^Ноутбук\s+", "", short_t, flags=re.I)
             clean_offers.append(
                 {
-                    "title": short_title,
+                    "title": short_t,
                     "price": m["price"],
                     "url": m["url"],
-                    "image": m["image"],
                 }
             )
         return {
             "live": True,
+            "is_laptop_price": form == "laptop",
             "price": min_p,
-            "min_price": min_p,
             "median_price": med_p,
-            "max_price": max_p,
             "offers_count": len(matched),
-            "source": "Розница РФ • CompDay (онлайн)",
-            "msrp_rub": msrp_rub_raw,
-            "markup_pct": round(((min_p - msrp_rub_raw) / msrp_rub_raw) * 100, 1) if msrp_rub_raw else 0,
+            "source": "Ноутбуки РФ (онлайн)" if form == "laptop" else "Розница РФ (онлайн)",
             "offers": clean_offers,
-            "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q="
-            + urllib.parse.quote(gpu["name"]),
-            "dns_search": "https://yandex.ru/search/?text="
-            + urllib.parse.quote(f"купить видеокарту {gpu['name']} цена руб"),
+            "avito_search": avito_url,
+            "dns_search": search_url,
         }
 
     fb = gpu["ru_fallback"]
-    fb_price = fb["price"]
     return {
         "live": False,
-        "price": fb_price,
-        "min_price": fb_price,
-        "median_price": fb_price,
-        "max_price": fb_price,
+        "is_laptop_price": form == "laptop",
+        "price": fb["price"],
+        "median_price": fb["price"],
         "offers_count": 0,
         "source": fb["market"],
-        "msrp_rub": msrp_rub_raw,
-        "markup_pct": round(((fb_price - msrp_rub_raw) / msrp_rub_raw) * 100, 1) if msrp_rub_raw else 0,
         "offers": [],
-        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q="
-        + urllib.parse.quote(gpu["name"]),
-        "dns_search": "https://yandex.ru/search/?text="
-        + urllib.parse.quote(f"купить видеокарту {gpu['name']} цена руб"),
+        "avito_search": avito_url,
+        "dns_search": search_url,
     }
 
 
@@ -244,7 +305,6 @@ class GPUCompareHandler(SimpleHTTPRequestHandler):
         super().__init__(*args, directory=STATIC_DIR, **kwargs)
 
     def log_message(self, fmt, *args):
-        # Лаконичные логи без мусора
         pass
 
     def _send_json(self, payload: dict, status: int = 200):
@@ -261,6 +321,10 @@ class GPUCompareHandler(SimpleHTTPRequestHandler):
         path = parsed.path
         qs = urllib.parse.parse_qs(parsed.query)
 
+        if path.endswith(".py") or "/.git" in path:
+            self.send_error(403)
+            return
+
         if path == "/api/gpus":
             force = qs.get("refresh", ["0"])[0] == "1"
             cat = refresh_live_catalog(force=force)
@@ -276,57 +340,11 @@ class GPUCompareHandler(SimpleHTTPRequestHandler):
                     "ok": True,
                     "max_compare": 10,
                     "fetched_at": int(cat["fetched_at"]),
-                    "catalog_total_offers": len(cat["items"]),
+                    "catalog_total_offers": len(cat["items"]) + len(cat["laptop_items"]),
                     "live_matched_models": live_matched_gpus,
                     "cbr": cat["cbr"],
                     "parser_error": cat["error"],
                     "gpus": enriched,
-                }
-            )
-            return
-
-        if path == "/api/compare":
-            raw_ids = qs.get("ids", [""])[0]
-            ids = [x.strip() for x in raw_ids.split(",") if x.strip()][:10]
-            mode = qs.get("mode", ["1440p"])[0]
-            if mode not in ("1080p", "1440p", "4k", "rt", "work"):
-                mode = "1440p"
-
-            selected = [GPU_BY_ID[i] for i in ids if i in GPU_BY_ID]
-            if not selected:
-                self._send_json({"ok": False, "error": "Выберите хотя бы одну видеокарту"}, 400)
-                return
-
-            cat = refresh_live_catalog(force=False)
-            base_gpu = selected[0]
-            base_score = base_gpu["perf"][mode]
-
-            cards = []
-            for idx, g in enumerate(selected):
-                score = g["perf"][mode]
-                diff_vs_first_pct = round(((score - base_score) / base_score) * 100, 1)
-                first_vs_this_pct = round(((base_score - score) / score) * 100, 1)
-                pricing = build_price_info(g, cat)
-                rub_per_perf = round(pricing["price"] / score) if score > 0 else 0
-                cards.append(
-                    {
-                        "slot": idx + 1,
-                        "id": g["id"],
-                        "name": g["name"],
-                        "score": score,
-                        "diff_vs_first_pct": diff_vs_first_pct,
-                        "first_vs_this_pct": first_vs_this_pct,
-                        "rub_per_perf": rub_per_perf,
-                        "pricing": pricing,
-                    }
-                )
-
-            self._send_json(
-                {
-                    "ok": True,
-                    "mode": mode,
-                    "baseline": {"id": base_gpu["id"], "name": base_gpu["name"], "score": base_score},
-                    "cards": cards,
                 }
             )
             return
@@ -340,7 +358,6 @@ class ReusableThreadingHTTPServer(ThreadingHTTPServer):
 
 def main():
     port = int(os.environ.get("PORT", "8788"))
-    # Прогреваем живой каталог при старте в фоне, чтобы первый ответ был быстрым
     threading.Thread(target=refresh_live_catalog, kwargs={"force": True}, daemon=True).start()
     server = ReusableThreadingHTTPServer(("127.0.0.1", port), GPUCompareHandler)
     print(f"GPU Bench RU server listening on http://127.0.0.1:{port}", flush=True)
