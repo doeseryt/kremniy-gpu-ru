@@ -1,0 +1,36 @@
+name: Обновление цен РФ (CompDay + ЦБ РФ)
+
+on:
+  schedule:
+    - cron: '15 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-ru-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Scrape live Russian GPU prices & CBR rates
+        run: python3 scripts/update_prices.py
+
+      - name: Commit updated gpus-live.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gpus-live.json
+          if git diff --cached --quiet; then
+            echo "Цены не изменились"
+          else
+            git commit -m "chore(prices): автообновление живых цен РФ"
+            git push
+          fi

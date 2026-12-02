@@ -1,0 +1,3202 @@
+{
+  "ok": true,
+  "max_compare": 10,
+  "fetched_at": 1796231063,
+  "catalog_total_offers": 212,
+  "live_matched_models": 22,
+  "cbr": {
+    "usd": 83.04,
+    "cny": 12.43,
+    "date": "2026-12-03"
+  },
+  "parser_error": null,
+  "gpus": [
+    {
+      "id": "rtx-5090",
+      "name": "GeForce RTX 5090",
+      "vendor": "NVIDIA",
+      "series": "RTX 50 (Blackwell)",
+      "arch": "Blackwell (GB202)",
+      "process_nm": 4,
+      "year": 2025,
+      "vram_gb": 32,
+      "vram_type": "GDDR7",
+      "bus_bit": 512,
+      "bandwidth_gbs": 1792,
+      "cores": 21760,
+      "boost_mhz": 2407,
+      "tflops_fp32": 104.8,
+      "tdp_w": 575,
+      "psu_w": 1000,
+      "power_conn": "1x 16-pin (12V-2x6)",
+      "pcie": "PCIe 5.0 x16",
+      "upscaler": "DLSS 4 (Multi Frame Gen)",
+      "msrp_usd": 1999,
+      "perf": {
+        "1080p": 278,
+        "1440p": 332,
+        "4k": 388,
+        "rt": 425,
+        "work": 440
+      },
+      "fps": {
+        "1080p": 218,
+        "1440p": 186,
+        "4k": 124
+      },
+      "ru_fallback": {
+        "price": 465000,
+        "market": "Розница / Маркетплейсы РФ"
+      },
+      "match_rules": {
+        "must": [
+          "5090"
+        ],
+        "must_not": [
+          "laptop",
+          "mobile",
+          "pro "
+        ],
+        "vram": 32
+      },
+      "pricing": {
+        "live": true,
+        "price": 857153,
+        "min_price": 857153,
+        "median_price": 857153,
+        "max_price": 857153,
+        "offers_count": 1,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 165997,
+        "markup_pct": 416.4,
+        "offers": [
+          {
+            "title": "GeForce RTX 5090 ASUS ROG Astral OC 32Gb (ROG-ASTRAL-RTX5090-O32G-GAMING)",
+            "price": 857153,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/583277.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%205090",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%205090%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-5080",
+      "name": "GeForce RTX 5080",
+      "vendor": "NVIDIA",
+      "series": "RTX 50 (Blackwell)",
+      "arch": "Blackwell (GB203)",
+      "process_nm": 4,
+      "year": 2025,
+      "vram_gb": 16,
+      "vram_type": "GDDR7",
+      "bus_bit": 256,
+      "bandwidth_gbs": 960,
+      "cores": 10752,
+      "boost_mhz": 2617,
+      "tflops_fp32": 56.3,
+      "tdp_w": 360,
+      "psu_w": 850,
+      "power_conn": "1x 16-pin (12V-2x6)",
+      "pcie": "PCIe 5.0 x16",
+      "upscaler": "DLSS 4 (Multi Frame Gen)",
+      "msrp_usd": 999,
+      "perf": {
+        "1080p": 215,
+        "1440p": 246,
+        "4k": 268,
+        "rt": 288,
+        "work": 285
+      },
+      "fps": {
+        "1080p": 176,
+        "1440p": 142,
+        "4k": 86
+      },
+      "ru_fallback": {
+        "price": 204500,
+        "market": "Розница РФ"
+      },
+      "match_rules": {
+        "must": [
+          "5080"
+        ],
+        "must_not": [
+          "ti",
+          "super",
+          "laptop"
+        ],
+        "vram": 16
+      },
+      "pricing": {
+        "live": true,
+        "price": 195490,
+        "min_price": 195490,
+        "median_price": 256990,
+        "max_price": 299920,
+        "offers_count": 17,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 82957,
+        "markup_pct": 135.7,
+        "offers": [
+          {
+            "title": "GeForce RTX 5080 Palit GamingPro OC V1 16GB (NE75080S19T2-GB2031Y)",
+            "price": 195490,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/607275.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5080 Palit GamingPro V1 16Gb (NE75080019T2-GB2031Y)",
+            "price": 226490,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/573577.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5080 Palit GamingPro 16Gb (NE75080019T2-GB2031A)",
+            "price": 227990,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/556854.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5080 Palit GamingPro OC 16Gb (NE75080S19T2-GB2031A)",
+            "price": 227990,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/557441.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5080 INNO3D X3 16Gb (N50803-16D7-176068N)",
+            "price": 241799,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/562517.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5080 Gigabyte WINDFORCE OC V2 SFF 16GB (GV-N5080WF3OCV2-16GD)",
+            "price": 244990,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/617085.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%205080",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%205080%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-5070-ti",
+      "name": "GeForce RTX 5070 Ti",
+      "vendor": "NVIDIA",
+      "series": "RTX 50 (Blackwell)",
+      "arch": "Blackwell (GB203)",
+      "process_nm": 4,
+      "year": 2025,
+      "vram_gb": 16,
+      "vram_type": "GDDR7",
+      "bus_bit": 256,
+      "bandwidth_gbs": 896,
+      "cores": 8960,
+      "boost_mhz": 2452,
+      "tflops_fp32": 43.9,
+      "tdp_w": 300,
+      "psu_w": 750,
+      "power_conn": "1x 16-pin (12V-2x6)",
+      "pcie": "PCIe 5.0 x16",
+      "upscaler": "DLSS 4 (Multi Frame Gen)",
+      "msrp_usd": 749,
+      "perf": {
+        "1080p": 192,
+        "1440p": 214,
+        "4k": 228,
+        "rt": 244,
+        "work": 240
+      },
+      "fps": {
+        "1080p": 158,
+        "1440p": 124,
+        "4k": 73
+      },
+      "ru_fallback": {
+        "price": 180990,
+        "market": "Розница РФ"
+      },
+      "match_rules": {
+        "must": [
+          "5070",
+          "ti"
+        ],
+        "must_not": [
+          "super",
+          "laptop"
+        ],
+        "vram": 16
+      },
+      "pricing": {
+        "live": true,
+        "price": 180990,
+        "min_price": 180990,
+        "median_price": 182990,
+        "max_price": 197990,
+        "offers_count": 11,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 62197,
+        "markup_pct": 191.0,
+        "offers": [
+          {
+            "title": "GeForce RTX 5070 Ti Palit GamingPro-S 16Gb (NE7507T019T2-GB2031U)",
+            "price": 180990,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/575755.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5070 Ti Palit GamingPro-S OC 16Gb (NE7507TS19T2-GB2031U)",
+            "price": 181990,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/575537.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5070 Ti MSI 16Gb (RTX 5070 Ti 16G SHADOW 3X)",
+            "price": 182990,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/575536.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5070 Ti Gigabyte EAGLE OC ICE SFF 16Gb (GV-N507TEAGLEOC ICE-16GD)",
+            "price": 182990,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/559272.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "Gigabyte GeForce RTX 5070 Ti GAMING OC 16GB (GV-N507TGAMING OC-16GD)",
+            "price": 182990,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/559080.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5070 Ti Gigabyte WINDFORCE OC SFF 16Gb (GV-N507TWF3OC-16GD)",
+            "price": 182990,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/559081.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%205070%20Ti",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%205070%20Ti%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-5070",
+      "name": "GeForce RTX 5070",
+      "vendor": "NVIDIA",
+      "series": "RTX 50 (Blackwell)",
+      "arch": "Blackwell (GB205)",
+      "process_nm": 4,
+      "year": 2025,
+      "vram_gb": 12,
+      "vram_type": "GDDR7",
+      "bus_bit": 192,
+      "bandwidth_gbs": 672,
+      "cores": 6144,
+      "boost_mhz": 2512,
+      "tflops_fp32": 30.9,
+      "tdp_w": 250,
+      "psu_w": 650,
+      "power_conn": "1x 16-pin (12V-2x6)",
+      "pcie": "PCIe 5.0 x16",
+      "upscaler": "DLSS 4 (Multi Frame Gen)",
+      "msrp_usd": 549,
+      "perf": {
+        "1080p": 162,
+        "1440p": 174,
+        "4k": 178,
+        "rt": 190,
+        "work": 186
+      },
+      "fps": {
+        "1080p": 135,
+        "1440p": 102,
+        "4k": 57
+      },
+      "ru_fallback": {
+        "price": 121990,
+        "market": "Розница РФ"
+      },
+      "match_rules": {
+        "must": [
+          "5070"
+        ],
+        "must_not": [
+          "ti",
+          "super",
+          "laptop"
+        ],
+        "vram": 12
+      },
+      "pricing": {
+        "live": true,
+        "price": 121990,
+        "min_price": 121990,
+        "median_price": 126990,
+        "max_price": 137990,
+        "offers_count": 15,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 45589,
+        "markup_pct": 167.6,
+        "offers": [
+          {
+            "title": "GeForce RTX 5070 Palit White OC 12Gb (NE75070U19K9-GB2050W)",
+            "price": 121990,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/584285.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5070 ASUS OC 12Gb (DUAL-RTX5070-O12G)",
+            "price": 122590,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/574639.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5070 Gigabyte WINDFORCE OC SFF 12Gb (GV-N5070WF3OC-12GD)",
+            "price": 123990,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/565788.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5070 Gigabyte EAGLE OC SFF 12Gb (GV-N5070EAGLE OC-12GD)",
+            "price": 123990,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/560708.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5070 Palit GamingPro-S 12Gb (NE75070019K9-GB2050U)",
+            "price": 124490,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/572975.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5070 MSI OC 12Gb (RTX 5070 12G SHADOW 2X OC)",
+            "price": 124990,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/560710.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%205070",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%205070%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-5060-ti-16",
+      "name": "GeForce RTX 5060 Ti 16GB",
+      "vendor": "NVIDIA",
+      "series": "RTX 50 (Blackwell)",
+      "arch": "Blackwell (GB206)",
+      "process_nm": 4,
+      "year": 2025,
+      "vram_gb": 16,
+      "vram_type": "GDDR7",
+      "bus_bit": 128,
+      "bandwidth_gbs": 448,
+      "cores": 4608,
+      "boost_mhz": 2572,
+      "tflops_fp32": 23.7,
+      "tdp_w": 180,
+      "psu_w": 600,
+      "power_conn": "1x 8-pin / 16-pin",
+      "pcie": "PCIe 5.0 x8",
+      "upscaler": "DLSS 4 (Multi Frame Gen)",
+      "msrp_usd": 429,
+      "perf": {
+        "1080p": 134,
+        "1440p": 141,
+        "4k": 144,
+        "rt": 152,
+        "work": 155
+      },
+      "fps": {
+        "1080p": 114,
+        "1440p": 83,
+        "4k": 46
+      },
+      "ru_fallback": {
+        "price": 89490,
+        "market": "Розница РФ"
+      },
+      "match_rules": {
+        "must": [
+          "5060",
+          "ti"
+        ],
+        "must_not": [
+          "super",
+          "laptop"
+        ],
+        "vram": 16
+      },
+      "pricing": {
+        "live": true,
+        "price": 89490,
+        "min_price": 89490,
+        "median_price": 100290,
+        "max_price": 116980,
+        "offers_count": 8,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 35624,
+        "markup_pct": 151.2,
+        "offers": [
+          {
+            "title": "GeForce RTX 5060 Ti Gigabyte 16Gb (GV-N506TWF2OC-16GD)",
+            "price": 89490,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/567298.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5060 Ti MSI OC 16Gb (RTX 5060 TI 16G SHADOW 2X OC PLUS)",
+            "price": 91490,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/577783.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5060 Ti Gigabyte 16Gb (GV-N506TEAGLEOC ICE-16GD)",
+            "price": 92740,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/567300.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5060 Ti ASUS Dual White OC 16Gb (DUAL-RTX5060TI-O16G-WHITE)",
+            "price": 99490,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/585979.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5060 Ti ASUS OC 16Gb (DUAL-RTX5060TI-O16G)",
+            "price": 101090,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/571188.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5060 Ti ASUS PRIME OC 16Gb (PRIME-RTX5060TI-O16G)",
+            "price": 109920,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/570137.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%205060%20Ti%2016GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%205060%20Ti%2016GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-5060-ti-8",
+      "name": "GeForce RTX 5060 Ti 8GB",
+      "vendor": "NVIDIA",
+      "series": "RTX 50 (Blackwell)",
+      "arch": "Blackwell (GB206)",
+      "process_nm": 4,
+      "year": 2025,
+      "vram_gb": 8,
+      "vram_type": "GDDR7",
+      "bus_bit": 128,
+      "bandwidth_gbs": 448,
+      "cores": 4608,
+      "boost_mhz": 2572,
+      "tflops_fp32": 23.7,
+      "tdp_w": 180,
+      "psu_w": 600,
+      "power_conn": "1x 8-pin",
+      "pcie": "PCIe 5.0 x8",
+      "upscaler": "DLSS 4 (Multi Frame Gen)",
+      "msrp_usd": 379,
+      "perf": {
+        "1080p": 130,
+        "1440p": 131,
+        "4k": 118,
+        "rt": 132,
+        "work": 134
+      },
+      "fps": {
+        "1080p": 110,
+        "1440p": 77,
+        "4k": 38
+      },
+      "ru_fallback": {
+        "price": 63490,
+        "market": "Розница РФ"
+      },
+      "match_rules": {
+        "must": [
+          "5060",
+          "ti"
+        ],
+        "must_not": [
+          "16g",
+          "16 гб",
+          "laptop"
+        ],
+        "vram": 8
+      },
+      "pricing": {
+        "live": true,
+        "price": 63490,
+        "min_price": 63490,
+        "median_price": 64990,
+        "max_price": 67490,
+        "offers_count": 10,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 31472,
+        "markup_pct": 101.7,
+        "offers": [
+          {
+            "title": "GeForce RTX 5060 Ti Palit Dual 8Gb (NE7506T019P1-GB2062D)",
+            "price": 63490,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/568758.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5060 Ti Gigabyte WINDFORCE OC 8Gb (GV-N506TWF2OC-8GD)",
+            "price": 64490,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/570141.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5060 Ti MSI OC 8Gb (RTX 5060 Ti 8G VENTUS 2X OC PLUS)",
+            "price": 64490,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/568757.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5060 Ti MSI 8Gb (RTX 5060 TI 8G VENTUS 2X PLUS)",
+            "price": 64490,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/574133.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5060 Ti Palit Dual OC 8Gb (NE7506TT19P1-GB2062D)",
+            "price": 64490,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/569552.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5060 Ti Gigabyte WINDFORCE MAX OC 8Gb (GV-N506TWF2MAX OC-8GD)",
+            "price": 65490,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/582010.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%205060%20Ti%208GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%205060%20Ti%208GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-5060",
+      "name": "GeForce RTX 5060 8GB",
+      "vendor": "NVIDIA",
+      "series": "RTX 50 (Blackwell)",
+      "arch": "Blackwell (GB206)",
+      "process_nm": 4,
+      "year": 2025,
+      "vram_gb": 8,
+      "vram_type": "GDDR7",
+      "bus_bit": 128,
+      "bandwidth_gbs": 448,
+      "cores": 3840,
+      "boost_mhz": 2497,
+      "tflops_fp32": 19.2,
+      "tdp_w": 145,
+      "psu_w": 550,
+      "power_conn": "1x 8-pin",
+      "pcie": "PCIe 5.0 x8",
+      "upscaler": "DLSS 4 (Multi Frame Gen)",
+      "msrp_usd": 299,
+      "perf": {
+        "1080p": 116,
+        "1440p": 117,
+        "4k": 106,
+        "rt": 118,
+        "work": 119
+      },
+      "fps": {
+        "1080p": 98,
+        "1440p": 69,
+        "4k": 34
+      },
+      "ru_fallback": {
+        "price": 56400,
+        "market": "Розница РФ"
+      },
+      "match_rules": {
+        "must": [
+          "5060"
+        ],
+        "must_not": [
+          "ti",
+          "super",
+          "laptop"
+        ],
+        "vram": 8
+      },
+      "pricing": {
+        "live": true,
+        "price": 56400,
+        "min_price": 56400,
+        "median_price": 58490,
+        "max_price": 64090,
+        "offers_count": 15,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 24829,
+        "markup_pct": 127.2,
+        "offers": [
+          {
+            "title": "GeForce RTX 5060 MSI OC 8Gb (RTX 5060 8G SHADOW 2X OC MAX)",
+            "price": 56400,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/603455.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5060 Palit Infinity 2 OC V1 8GB (NE75060V19P1-GB2051L)",
+            "price": 57490,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/622559.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5060 Palit Infinity 2 OC 8Gb (NE75060V19P1-GB2063L)",
+            "price": 57920,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/592685.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5060 MSI OC 8Gb (RTX 5060 8G INSPIRE 2X OC)",
+            "price": 58090,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/579238.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5060 MSI OC 8GB (RTX 5060 8G VENTUS 2X OC V1)",
+            "price": 58490,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/615083.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 5060 Gigabyte WINDFORCE MAX OC 8Gb (GV-N5060WF2MAX OC-8GD)",
+            "price": 58490,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/581041.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%205060%208GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%205060%208GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rx-9070-xt",
+      "name": "Radeon RX 9070 XT",
+      "vendor": "AMD",
+      "series": "RX 9000 (RDNA 4)",
+      "arch": "RDNA 4 (Navi 48 XT)",
+      "process_nm": 4,
+      "year": 2025,
+      "vram_gb": 16,
+      "vram_type": "GDDR6",
+      "bus_bit": 256,
+      "bandwidth_gbs": 640,
+      "cores": 4096,
+      "boost_mhz": 2970,
+      "tflops_fp32": 48.7,
+      "tdp_w": 304,
+      "psu_w": 750,
+      "power_conn": "2x / 3x 8-pin",
+      "pcie": "PCIe 5.0 x16",
+      "upscaler": "FSR 4 (ML Upscaling + FG)",
+      "msrp_usd": 599,
+      "perf": {
+        "1080p": 188,
+        "1440p": 208,
+        "4k": 219,
+        "rt": 206,
+        "work": 195
+      },
+      "fps": {
+        "1080p": 155,
+        "1440p": 121,
+        "4k": 70
+      },
+      "ru_fallback": {
+        "price": 112000,
+        "market": "Розница РФ"
+      },
+      "match_rules": {
+        "must": [
+          "9070",
+          "xt"
+        ],
+        "must_not": [
+          "gre",
+          "laptop"
+        ],
+        "vram": 16
+      },
+      "pricing": {
+        "live": true,
+        "price": 112000,
+        "min_price": 112000,
+        "median_price": 121990,
+        "max_price": 133600,
+        "offers_count": 6,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 49741,
+        "markup_pct": 125.2,
+        "offers": [
+          {
+            "title": "Radeon RX 9070 XT ASUS OC 16Gb ( PRIME-RX9070XT-O16G-WHITE)",
+            "price": 112000,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/593532.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "Radeon RX 9070 XT Sapphire Pulse 16Gb (11348-03-20G)",
+            "price": 115000,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/565903.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "Radeon RX 9070 XT Sapphire Pure 16Gb (11348-02-20G)",
+            "price": 119490,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/565904.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "Radeon RX 9070 XT Gigabyte AORUS ELITE 16Gb (GV-R9070XTAORUS E-16GD)",
+            "price": 124490,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/560703.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "Radeon RX 9070 XT Sapphire Nitro+ 16Gb (11348-01-20G)",
+            "price": 124490,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/565902.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "Radeon RX 9070 XT Gigabyte GAMING OC 16GB (GV-R9070XTGAMING OC-16GD)",
+            "price": 133600,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/559842.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=Radeon%20RX%209070%20XT",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20Radeon%20RX%209070%20XT%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rx-9070",
+      "name": "Radeon RX 9070",
+      "vendor": "AMD",
+      "series": "RX 9000 (RDNA 4)",
+      "arch": "RDNA 4 (Navi 48 XL)",
+      "process_nm": 4,
+      "year": 2025,
+      "vram_gb": 16,
+      "vram_type": "GDDR6",
+      "bus_bit": 256,
+      "bandwidth_gbs": 640,
+      "cores": 3584,
+      "boost_mhz": 2520,
+      "tflops_fp32": 36.1,
+      "tdp_w": 220,
+      "psu_w": 650,
+      "power_conn": "2x 8-pin",
+      "pcie": "PCIe 5.0 x16",
+      "upscaler": "FSR 4 (ML Upscaling + FG)",
+      "msrp_usd": 549,
+      "perf": {
+        "1080p": 170,
+        "1440p": 185,
+        "4k": 192,
+        "rt": 180,
+        "work": 174
+      },
+      "fps": {
+        "1080p": 141,
+        "1440p": 108,
+        "4k": 61
+      },
+      "ru_fallback": {
+        "price": 104057,
+        "market": "Розница РФ"
+      },
+      "match_rules": {
+        "must": [
+          "9070"
+        ],
+        "must_not": [
+          "xt",
+          "gre",
+          "laptop"
+        ],
+        "vram": 16
+      },
+      "pricing": {
+        "live": true,
+        "price": 104057,
+        "min_price": 104057,
+        "median_price": 104057,
+        "max_price": 104057,
+        "offers_count": 1,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 45589,
+        "markup_pct": 128.3,
+        "offers": [
+          {
+            "title": "Radeon RX 9070 Sapphire Nitro+ OC 16Gb (11349-01-20G)",
+            "price": 104057,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/596074.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=Radeon%20RX%209070",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20Radeon%20RX%209070%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rx-9070-gre",
+      "name": "Radeon RX 9070 GRE 12GB",
+      "vendor": "AMD",
+      "series": "RX 9000 (RDNA 4)",
+      "arch": "RDNA 4 (Navi 48 GRE)",
+      "process_nm": 4,
+      "year": 2025,
+      "vram_gb": 12,
+      "vram_type": "GDDR6",
+      "bus_bit": 192,
+      "bandwidth_gbs": 432,
+      "cores": 3072,
+      "boost_mhz": 2790,
+      "tflops_fp32": 34.3,
+      "tdp_w": 220,
+      "psu_w": 650,
+      "power_conn": "2x 8-pin",
+      "pcie": "PCIe 5.0 x16",
+      "upscaler": "FSR 4 (ML Upscaling + FG)",
+      "msrp_usd": 449,
+      "perf": {
+        "1080p": 152,
+        "1440p": 161,
+        "4k": 162,
+        "rt": 154,
+        "work": 150
+      },
+      "fps": {
+        "1080p": 127,
+        "1440p": 94,
+        "4k": 52
+      },
+      "ru_fallback": {
+        "price": 79500,
+        "market": "Розница РФ"
+      },
+      "match_rules": {
+        "must": [
+          "9070",
+          "gre"
+        ],
+        "must_not": [
+          "xt",
+          "laptop"
+        ],
+        "vram": 12
+      },
+      "pricing": {
+        "live": true,
+        "price": 79500,
+        "min_price": 79500,
+        "median_price": 80620,
+        "max_price": 81740,
+        "offers_count": 2,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 37285,
+        "markup_pct": 113.2,
+        "offers": [
+          {
+            "title": "Radeon RX 9070 GRE Gigabyte GAMING OC 12GB (GV-R907GREGAMING OC-12GD)",
+            "price": 79500,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/614166.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "Radeon RX 9070 GRE Sapphire Pulse OC 12GB (11354-01-20G)",
+            "price": 81740,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/619539.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=Radeon%20RX%209070%20GRE%2012GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20Radeon%20RX%209070%20GRE%2012GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rx-9060-xt-16",
+      "name": "Radeon RX 9060 XT 16GB",
+      "vendor": "AMD",
+      "series": "RX 9000 (RDNA 4)",
+      "arch": "RDNA 4 (Navi 44 XT)",
+      "process_nm": 4,
+      "year": 2025,
+      "vram_gb": 16,
+      "vram_type": "GDDR6",
+      "bus_bit": 128,
+      "bandwidth_gbs": 322,
+      "cores": 2048,
+      "boost_mhz": 3130,
+      "tflops_fp32": 25.6,
+      "tdp_w": 160,
+      "psu_w": 550,
+      "power_conn": "1x 8-pin",
+      "pcie": "PCIe 5.0 x16",
+      "upscaler": "FSR 4 (ML Upscaling + FG)",
+      "msrp_usd": 349,
+      "perf": {
+        "1080p": 131,
+        "1440p": 136,
+        "4k": 137,
+        "rt": 130,
+        "work": 128
+      },
+      "fps": {
+        "1080p": 111,
+        "1440p": 80,
+        "4k": 44
+      },
+      "ru_fallback": {
+        "price": 73950,
+        "market": "Розница РФ"
+      },
+      "match_rules": {
+        "must": [
+          "9060",
+          "xt"
+        ],
+        "must_not": [
+          "laptop"
+        ],
+        "vram": 16
+      },
+      "pricing": {
+        "live": true,
+        "price": 73950,
+        "min_price": 73950,
+        "median_price": 82314,
+        "max_price": 95766,
+        "offers_count": 4,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 28981,
+        "markup_pct": 155.2,
+        "offers": [
+          {
+            "title": "Radeon RX 9060 XT Sapphire Pulse Gaming OC 16Gb (11350-03-20G)",
+            "price": 73950,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/573386.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "Radeon RX 9060 XT Sapphire Pure Gaming OC 16Gb (11350-02-20G)",
+            "price": 74380,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/573387.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "Radeon RX 9060 XT Gigabyte GAMING OC 16Gb (GV-R9060XTGAMING OC-16GD)",
+            "price": 90247,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/573707.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "Radeon RX 9060 XT Sapphire Nitro+ OC 16Gb (11350-01-20G)",
+            "price": 95766,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/584530.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=Radeon%20RX%209060%20XT%2016GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20Radeon%20RX%209060%20XT%2016GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rx-9060-xt-8",
+      "name": "Radeon RX 9060 XT 8GB",
+      "vendor": "AMD",
+      "series": "RX 9000 (RDNA 4)",
+      "arch": "RDNA 4 (Navi 44 XT)",
+      "process_nm": 4,
+      "year": 2025,
+      "vram_gb": 8,
+      "vram_type": "GDDR6",
+      "bus_bit": 128,
+      "bandwidth_gbs": 322,
+      "cores": 2048,
+      "boost_mhz": 3130,
+      "tflops_fp32": 25.6,
+      "tdp_w": 150,
+      "psu_w": 550,
+      "power_conn": "1x 8-pin",
+      "pcie": "PCIe 5.0 x16",
+      "upscaler": "FSR 4 (ML Upscaling + FG)",
+      "msrp_usd": 299,
+      "perf": {
+        "1080p": 126,
+        "1440p": 125,
+        "4k": 112,
+        "rt": 115,
+        "work": 116
+      },
+      "fps": {
+        "1080p": 107,
+        "1440p": 74,
+        "4k": 36
+      },
+      "ru_fallback": {
+        "price": 53000,
+        "market": "Розница РФ"
+      },
+      "match_rules": {
+        "must": [
+          "9060",
+          "xt"
+        ],
+        "must_not": [
+          "16g",
+          "16 гб",
+          "laptop"
+        ],
+        "vram": 8
+      },
+      "pricing": {
+        "live": true,
+        "price": 53000,
+        "min_price": 53000,
+        "median_price": 56336,
+        "max_price": 59673,
+        "offers_count": 2,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 24829,
+        "markup_pct": 113.5,
+        "offers": [
+          {
+            "title": "Radeon RX 9060 XT Sapphire Pulse 8Gb (11350-05-20G)",
+            "price": 53000,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/601118.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "Radeon RX 9060 XT Sapphire Pulse OC 8Gb (11350-04-20G)",
+            "price": 59673,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/584531.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=Radeon%20RX%209060%20XT%208GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20Radeon%20RX%209060%20XT%208GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rx-9060",
+      "name": "Radeon RX 9060 8GB",
+      "vendor": "AMD",
+      "series": "RX 9000 (RDNA 4)",
+      "arch": "RDNA 4 (Navi 44 XL)",
+      "process_nm": 4,
+      "year": 2025,
+      "vram_gb": 8,
+      "vram_type": "GDDR6",
+      "bus_bit": 128,
+      "bandwidth_gbs": 288,
+      "cores": 1792,
+      "boost_mhz": 2990,
+      "tflops_fp32": 21.4,
+      "tdp_w": 132,
+      "psu_w": 500,
+      "power_conn": "1x 8-pin",
+      "pcie": "PCIe 5.0 x16",
+      "upscaler": "FSR 4 (ML Upscaling + FG)",
+      "msrp_usd": 269,
+      "perf": {
+        "1080p": 112,
+        "1440p": 111,
+        "4k": 99,
+        "rt": 103,
+        "work": 104
+      },
+      "fps": {
+        "1080p": 95,
+        "1440p": 65,
+        "4k": 32
+      },
+      "ru_fallback": {
+        "price": 50000,
+        "market": "Розница РФ"
+      },
+      "match_rules": {
+        "must": [
+          "9060"
+        ],
+        "must_not": [
+          "xt",
+          "laptop"
+        ],
+        "vram": 8
+      },
+      "pricing": {
+        "live": true,
+        "price": 50000,
+        "min_price": 50000,
+        "median_price": 50000,
+        "max_price": 50000,
+        "offers_count": 1,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 22338,
+        "markup_pct": 123.8,
+        "offers": [
+          {
+            "title": "Radeon RX 9060 Sapphire PULSE OC 8GB (11351-14-10G) OEM",
+            "price": 50000,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/625123.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=Radeon%20RX%209060%208GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20Radeon%20RX%209060%208GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-4090",
+      "name": "GeForce RTX 4090",
+      "vendor": "NVIDIA",
+      "series": "RTX 40 (Ada)",
+      "arch": "Ada Lovelace (AD102)",
+      "process_nm": 4,
+      "year": 2022,
+      "vram_gb": 24,
+      "vram_type": "GDDR6X",
+      "bus_bit": 384,
+      "bandwidth_gbs": 1008,
+      "cores": 16384,
+      "boost_mhz": 2520,
+      "tflops_fp32": 82.6,
+      "tdp_w": 450,
+      "psu_w": 850,
+      "power_conn": "1x 16-pin (12VHPWR)",
+      "pcie": "PCIe 4.0 x16",
+      "upscaler": "DLSS 3.7 (Frame Gen)",
+      "msrp_usd": 1599,
+      "perf": {
+        "1080p": 242,
+        "1440p": 278,
+        "4k": 304,
+        "rt": 326,
+        "work": 335
+      },
+      "fps": {
+        "1080p": 195,
+        "1440p": 160,
+        "4k": 97
+      },
+      "ru_fallback": {
+        "price": 235000,
+        "market": "Вторичка РФ (Авито) / Остатки"
+      },
+      "match_rules": {
+        "must": [
+          "4090"
+        ],
+        "must_not": [
+          "laptop",
+          "mobile"
+        ],
+        "vram": 24
+      },
+      "pricing": {
+        "live": false,
+        "price": 235000,
+        "min_price": 235000,
+        "median_price": 235000,
+        "max_price": 235000,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито) / Остатки",
+        "msrp_rub": 132781,
+        "markup_pct": 77.0,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%204090",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%204090%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-4080-super",
+      "name": "GeForce RTX 4080 Super",
+      "vendor": "NVIDIA",
+      "series": "RTX 40 (Ada)",
+      "arch": "Ada Lovelace (AD103)",
+      "process_nm": 4,
+      "year": 2024,
+      "vram_gb": 16,
+      "vram_type": "GDDR6X",
+      "bus_bit": 256,
+      "bandwidth_gbs": 736,
+      "cores": 10240,
+      "boost_mhz": 2550,
+      "tflops_fp32": 52.2,
+      "tdp_w": 320,
+      "psu_w": 750,
+      "power_conn": "1x 16-pin (12V-2x6)",
+      "pcie": "PCIe 4.0 x16",
+      "upscaler": "DLSS 3.7 (Frame Gen)",
+      "msrp_usd": 999,
+      "perf": {
+        "1080p": 198,
+        "1440p": 220,
+        "4k": 233,
+        "rt": 248,
+        "work": 246
+      },
+      "fps": {
+        "1080p": 163,
+        "1440p": 128,
+        "4k": 75
+      },
+      "ru_fallback": {
+        "price": 118000,
+        "market": "Вторичка РФ (Авито) / Остатки"
+      },
+      "match_rules": {
+        "must": [
+          "4080",
+          "super"
+        ],
+        "must_not": [
+          "laptop"
+        ],
+        "vram": 16
+      },
+      "pricing": {
+        "live": false,
+        "price": 118000,
+        "min_price": 118000,
+        "median_price": 118000,
+        "max_price": 118000,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито) / Остатки",
+        "msrp_rub": 82957,
+        "markup_pct": 42.2,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%204080%20Super",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%204080%20Super%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-4070-ti-super",
+      "name": "GeForce RTX 4070 Ti Super",
+      "vendor": "NVIDIA",
+      "series": "RTX 40 (Ada)",
+      "arch": "Ada Lovelace (AD103)",
+      "process_nm": 4,
+      "year": 2024,
+      "vram_gb": 16,
+      "vram_type": "GDDR6X",
+      "bus_bit": 256,
+      "bandwidth_gbs": 672,
+      "cores": 8448,
+      "boost_mhz": 2610,
+      "tflops_fp32": 44.1,
+      "tdp_w": 285,
+      "psu_w": 700,
+      "power_conn": "1x 16-pin (12V-2x6)",
+      "pcie": "PCIe 4.0 x16",
+      "upscaler": "DLSS 3.7 (Frame Gen)",
+      "msrp_usd": 799,
+      "perf": {
+        "1080p": 176,
+        "1440p": 191,
+        "4k": 199,
+        "rt": 212,
+        "work": 210
+      },
+      "fps": {
+        "1080p": 146,
+        "1440p": 111,
+        "4k": 64
+      },
+      "ru_fallback": {
+        "price": 95000,
+        "market": "Вторичка РФ (Авито) / Остатки"
+      },
+      "match_rules": {
+        "must": [
+          "4070",
+          "ti",
+          "super"
+        ],
+        "must_not": [
+          "laptop"
+        ],
+        "vram": 16
+      },
+      "pricing": {
+        "live": false,
+        "price": 95000,
+        "min_price": 95000,
+        "median_price": 95000,
+        "max_price": 95000,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито) / Остатки",
+        "msrp_rub": 66349,
+        "markup_pct": 43.2,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%204070%20Ti%20Super",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%204070%20Ti%20Super%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-4070-super",
+      "name": "GeForce RTX 4070 Super",
+      "vendor": "NVIDIA",
+      "series": "RTX 40 (Ada)",
+      "arch": "Ada Lovelace (AD104)",
+      "process_nm": 4,
+      "year": 2024,
+      "vram_gb": 12,
+      "vram_type": "GDDR6X",
+      "bus_bit": 192,
+      "bandwidth_gbs": 504,
+      "cores": 7168,
+      "boost_mhz": 2475,
+      "tflops_fp32": 35.5,
+      "tdp_w": 220,
+      "psu_w": 650,
+      "power_conn": "1x 16-pin (12V-2x6)",
+      "pcie": "PCIe 4.0 x16",
+      "upscaler": "DLSS 3.7 (Frame Gen)",
+      "msrp_usd": 599,
+      "perf": {
+        "1080p": 156,
+        "1440p": 167,
+        "4k": 170,
+        "rt": 180,
+        "work": 178
+      },
+      "fps": {
+        "1080p": 130,
+        "1440p": 98,
+        "4k": 54
+      },
+      "ru_fallback": {
+        "price": 68000,
+        "market": "Вторичка РФ (Авито) / Остатки"
+      },
+      "match_rules": {
+        "must": [
+          "4070",
+          "super"
+        ],
+        "must_not": [
+          "ti",
+          "laptop"
+        ],
+        "vram": 12
+      },
+      "pricing": {
+        "live": false,
+        "price": 68000,
+        "min_price": 68000,
+        "median_price": 68000,
+        "max_price": 68000,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито) / Остатки",
+        "msrp_rub": 49741,
+        "markup_pct": 36.7,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%204070%20Super",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%204070%20Super%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-4070",
+      "name": "GeForce RTX 4070",
+      "vendor": "NVIDIA",
+      "series": "RTX 40 (Ada)",
+      "arch": "Ada Lovelace (AD104)",
+      "process_nm": 4,
+      "year": 2023,
+      "vram_gb": 12,
+      "vram_type": "GDDR6X",
+      "bus_bit": 192,
+      "bandwidth_gbs": 504,
+      "cores": 5888,
+      "boost_mhz": 2475,
+      "tflops_fp32": 29.1,
+      "tdp_w": 200,
+      "psu_w": 600,
+      "power_conn": "1x 8-pin / 16-pin",
+      "pcie": "PCIe 4.0 x16",
+      "upscaler": "DLSS 3.7 (Frame Gen)",
+      "msrp_usd": 549,
+      "perf": {
+        "1080p": 138,
+        "1440p": 146,
+        "4k": 148,
+        "rt": 156,
+        "work": 155
+      },
+      "fps": {
+        "1080p": 116,
+        "1440p": 86,
+        "4k": 47
+      },
+      "ru_fallback": {
+        "price": 56000,
+        "market": "Вторичка РФ (Авито) / Остатки"
+      },
+      "match_rules": {
+        "must": [
+          "4070"
+        ],
+        "must_not": [
+          "ti",
+          "super",
+          "laptop"
+        ],
+        "vram": 12
+      },
+      "pricing": {
+        "live": false,
+        "price": 56000,
+        "min_price": 56000,
+        "median_price": 56000,
+        "max_price": 56000,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито) / Остатки",
+        "msrp_rub": 45589,
+        "markup_pct": 22.8,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%204070",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%204070%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-4060-ti-16",
+      "name": "GeForce RTX 4060 Ti 16GB",
+      "vendor": "NVIDIA",
+      "series": "RTX 40 (Ada)",
+      "arch": "Ada Lovelace (AD106)",
+      "process_nm": 4,
+      "year": 2023,
+      "vram_gb": 16,
+      "vram_type": "GDDR6",
+      "bus_bit": 128,
+      "bandwidth_gbs": 288,
+      "cores": 4352,
+      "boost_mhz": 2535,
+      "tflops_fp32": 22.1,
+      "tdp_w": 165,
+      "psu_w": 550,
+      "power_conn": "1x 8-pin",
+      "pcie": "PCIe 4.0 x8",
+      "upscaler": "DLSS 3.7 (Frame Gen)",
+      "msrp_usd": 449,
+      "perf": {
+        "1080p": 121,
+        "1440p": 124,
+        "4k": 124,
+        "rt": 130,
+        "work": 136
+      },
+      "fps": {
+        "1080p": 103,
+        "1440p": 73,
+        "4k": 40
+      },
+      "ru_fallback": {
+        "price": 49000,
+        "market": "Вторичка РФ (Авито) / Остатки"
+      },
+      "match_rules": {
+        "must": [
+          "4060",
+          "ti"
+        ],
+        "must_not": [
+          "super",
+          "laptop"
+        ],
+        "vram": 16
+      },
+      "pricing": {
+        "live": false,
+        "price": 49000,
+        "min_price": 49000,
+        "median_price": 49000,
+        "max_price": 49000,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито) / Остатки",
+        "msrp_rub": 37285,
+        "markup_pct": 31.4,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%204060%20Ti%2016GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%204060%20Ti%2016GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-4060-ti-8",
+      "name": "GeForce RTX 4060 Ti 8GB",
+      "vendor": "NVIDIA",
+      "series": "RTX 40 (Ada)",
+      "arch": "Ada Lovelace (AD106)",
+      "process_nm": 4,
+      "year": 2023,
+      "vram_gb": 8,
+      "vram_type": "GDDR6",
+      "bus_bit": 128,
+      "bandwidth_gbs": 288,
+      "cores": 4352,
+      "boost_mhz": 2535,
+      "tflops_fp32": 22.1,
+      "tdp_w": 160,
+      "psu_w": 550,
+      "power_conn": "1x 8-pin",
+      "pcie": "PCIe 4.0 x8",
+      "upscaler": "DLSS 3.7 (Frame Gen)",
+      "msrp_usd": 399,
+      "perf": {
+        "1080p": 119,
+        "1440p": 119,
+        "4k": 109,
+        "rt": 120,
+        "work": 121
+      },
+      "fps": {
+        "1080p": 101,
+        "1440p": 70,
+        "4k": 35
+      },
+      "ru_fallback": {
+        "price": 41000,
+        "market": "Вторичка РФ (Авито) / Остатки"
+      },
+      "match_rules": {
+        "must": [
+          "4060",
+          "ti"
+        ],
+        "must_not": [
+          "16g",
+          "16 гб",
+          "laptop"
+        ],
+        "vram": 8
+      },
+      "pricing": {
+        "live": false,
+        "price": 41000,
+        "min_price": 41000,
+        "median_price": 41000,
+        "max_price": 41000,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито) / Остатки",
+        "msrp_rub": 33133,
+        "markup_pct": 23.7,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%204060%20Ti%208GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%204060%20Ti%208GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-4060",
+      "name": "GeForce RTX 4060 8GB",
+      "vendor": "NVIDIA",
+      "series": "RTX 40 (Ada)",
+      "arch": "Ada Lovelace (AD107)",
+      "process_nm": 4,
+      "year": 2023,
+      "vram_gb": 8,
+      "vram_type": "GDDR6",
+      "bus_bit": 128,
+      "bandwidth_gbs": 272,
+      "cores": 3072,
+      "boost_mhz": 2460,
+      "tflops_fp32": 15.1,
+      "tdp_w": 115,
+      "psu_w": 500,
+      "power_conn": "1x 8-pin",
+      "pcie": "PCIe 4.0 x8",
+      "upscaler": "DLSS 3.7 (Frame Gen)",
+      "msrp_usd": 299,
+      "perf": {
+        "1080p": 100,
+        "1440p": 100,
+        "4k": 100,
+        "rt": 100,
+        "work": 100
+      },
+      "fps": {
+        "1080p": 85,
+        "1440p": 59,
+        "4k": 31
+      },
+      "ru_fallback": {
+        "price": 45565,
+        "market": "Розница РФ"
+      },
+      "match_rules": {
+        "must": [
+          "4060"
+        ],
+        "must_not": [
+          "ti",
+          "super",
+          "laptop"
+        ],
+        "vram": 8
+      },
+      "pricing": {
+        "live": true,
+        "price": 45565,
+        "min_price": 45565,
+        "median_price": 45565,
+        "max_price": 45565,
+        "offers_count": 1,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 24829,
+        "markup_pct": 83.5,
+        "offers": [
+          {
+            "title": "GeForce RTX 4060 AFOX 8GB (AF4060-8192D6H7-V4)",
+            "price": 45565,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/623563.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%204060%208GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%204060%208GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rx-7900-xtx",
+      "name": "Radeon RX 7900 XTX",
+      "vendor": "AMD",
+      "series": "RX 7000 (RDNA 3)",
+      "arch": "RDNA 3 (Navi 31 XTX)",
+      "process_nm": 5,
+      "year": 2022,
+      "vram_gb": 24,
+      "vram_type": "GDDR6",
+      "bus_bit": 384,
+      "bandwidth_gbs": 960,
+      "cores": 6144,
+      "boost_mhz": 2500,
+      "tflops_fp32": 61.4,
+      "tdp_w": 355,
+      "psu_w": 800,
+      "power_conn": "2x / 3x 8-pin",
+      "pcie": "PCIe 4.0 x16",
+      "upscaler": "FSR 3.1 (Frame Gen)",
+      "msrp_usd": 999,
+      "perf": {
+        "1080p": 202,
+        "1440p": 225,
+        "4k": 238,
+        "rt": 192,
+        "work": 205
+      },
+      "fps": {
+        "1080p": 166,
+        "1440p": 131,
+        "4k": 76
+      },
+      "ru_fallback": {
+        "price": 98000,
+        "market": "Вторичка РФ (Авито) / Остатки"
+      },
+      "match_rules": {
+        "must": [
+          "7900",
+          "xtx"
+        ],
+        "must_not": [
+          "laptop"
+        ],
+        "vram": 24
+      },
+      "pricing": {
+        "live": false,
+        "price": 98000,
+        "min_price": 98000,
+        "median_price": 98000,
+        "max_price": 98000,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито) / Остатки",
+        "msrp_rub": 82957,
+        "markup_pct": 18.1,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=Radeon%20RX%207900%20XTX",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20Radeon%20RX%207900%20XTX%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rx-7900-xt",
+      "name": "Radeon RX 7900 XT",
+      "vendor": "AMD",
+      "series": "RX 7000 (RDNA 3)",
+      "arch": "RDNA 3 (Navi 31 XT)",
+      "process_nm": 5,
+      "year": 2022,
+      "vram_gb": 20,
+      "vram_type": "GDDR6",
+      "bus_bit": 320,
+      "bandwidth_gbs": 800,
+      "cores": 5376,
+      "boost_mhz": 2400,
+      "tflops_fp32": 51.6,
+      "tdp_w": 315,
+      "psu_w": 750,
+      "power_conn": "2x 8-pin",
+      "pcie": "PCIe 4.0 x16",
+      "upscaler": "FSR 3.1 (Frame Gen)",
+      "msrp_usd": 749,
+      "perf": {
+        "1080p": 182,
+        "1440p": 199,
+        "4k": 207,
+        "rt": 166,
+        "work": 180
+      },
+      "fps": {
+        "1080p": 150,
+        "1440p": 116,
+        "4k": 66
+      },
+      "ru_fallback": {
+        "price": 76000,
+        "market": "Вторичка РФ (Авито) / Остатки"
+      },
+      "match_rules": {
+        "must": [
+          "7900",
+          "xt"
+        ],
+        "must_not": [
+          "xtx",
+          "gre",
+          "laptop"
+        ],
+        "vram": 20
+      },
+      "pricing": {
+        "live": false,
+        "price": 76000,
+        "min_price": 76000,
+        "median_price": 76000,
+        "max_price": 76000,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито) / Остатки",
+        "msrp_rub": 62197,
+        "markup_pct": 22.2,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=Radeon%20RX%207900%20XT",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20Radeon%20RX%207900%20XT%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rx-7900-gre",
+      "name": "Radeon RX 7900 GRE",
+      "vendor": "AMD",
+      "series": "RX 7000 (RDNA 3)",
+      "arch": "RDNA 3 (Navi 31 XL)",
+      "process_nm": 5,
+      "year": 2024,
+      "vram_gb": 16,
+      "vram_type": "GDDR6",
+      "bus_bit": 256,
+      "bandwidth_gbs": 576,
+      "cores": 5120,
+      "boost_mhz": 2245,
+      "tflops_fp32": 46.0,
+      "tdp_w": 260,
+      "psu_w": 700,
+      "power_conn": "2x 8-pin",
+      "pcie": "PCIe 4.0 x16",
+      "upscaler": "FSR 3.1 (Frame Gen)",
+      "msrp_usd": 549,
+      "perf": {
+        "1080p": 158,
+        "1440p": 170,
+        "4k": 174,
+        "rt": 140,
+        "work": 156
+      },
+      "fps": {
+        "1080p": 132,
+        "1440p": 100,
+        "4k": 56
+      },
+      "ru_fallback": {
+        "price": 62000,
+        "market": "Вторичка РФ (Авито) / Остатки"
+      },
+      "match_rules": {
+        "must": [
+          "7900",
+          "gre"
+        ],
+        "must_not": [
+          "laptop"
+        ],
+        "vram": 16
+      },
+      "pricing": {
+        "live": false,
+        "price": 62000,
+        "min_price": 62000,
+        "median_price": 62000,
+        "max_price": 62000,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито) / Остатки",
+        "msrp_rub": 45589,
+        "markup_pct": 36.0,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=Radeon%20RX%207900%20GRE",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20Radeon%20RX%207900%20GRE%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rx-7800-xt",
+      "name": "Radeon RX 7800 XT",
+      "vendor": "AMD",
+      "series": "RX 7000 (RDNA 3)",
+      "arch": "RDNA 3 (Navi 32 XT)",
+      "process_nm": 5,
+      "year": 2023,
+      "vram_gb": 16,
+      "vram_type": "GDDR6",
+      "bus_bit": 256,
+      "bandwidth_gbs": 624,
+      "cores": 3840,
+      "boost_mhz": 2430,
+      "tflops_fp32": 37.3,
+      "tdp_w": 263,
+      "psu_w": 700,
+      "power_conn": "2x 8-pin",
+      "pcie": "PCIe 4.0 x16",
+      "upscaler": "FSR 3.1 (Frame Gen)",
+      "msrp_usd": 499,
+      "perf": {
+        "1080p": 146,
+        "1440p": 156,
+        "4k": 160,
+        "rt": 126,
+        "work": 140
+      },
+      "fps": {
+        "1080p": 122,
+        "1440p": 92,
+        "4k": 51
+      },
+      "ru_fallback": {
+        "price": 54000,
+        "market": "Вторичка РФ (Авито) / Остатки"
+      },
+      "match_rules": {
+        "must": [
+          "7800",
+          "xt"
+        ],
+        "must_not": [
+          "laptop"
+        ],
+        "vram": 16
+      },
+      "pricing": {
+        "live": false,
+        "price": 54000,
+        "min_price": 54000,
+        "median_price": 54000,
+        "max_price": 54000,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито) / Остатки",
+        "msrp_rub": 41437,
+        "markup_pct": 30.3,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=Radeon%20RX%207800%20XT",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20Radeon%20RX%207800%20XT%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rx-7700-xt",
+      "name": "Radeon RX 7700 XT",
+      "vendor": "AMD",
+      "series": "RX 7000 (RDNA 3)",
+      "arch": "RDNA 3 (Navi 32 XL)",
+      "process_nm": 5,
+      "year": 2023,
+      "vram_gb": 12,
+      "vram_type": "GDDR6",
+      "bus_bit": 192,
+      "bandwidth_gbs": 432,
+      "cores": 3456,
+      "boost_mhz": 2544,
+      "tflops_fp32": 35.2,
+      "tdp_w": 245,
+      "psu_w": 650,
+      "power_conn": "2x 8-pin",
+      "pcie": "PCIe 4.0 x16",
+      "upscaler": "FSR 3.1 (Frame Gen)",
+      "msrp_usd": 419,
+      "perf": {
+        "1080p": 128,
+        "1440p": 134,
+        "4k": 133,
+        "rt": 108,
+        "work": 120
+      },
+      "fps": {
+        "1080p": 108,
+        "1440p": 79,
+        "4k": 43
+      },
+      "ru_fallback": {
+        "price": 46000,
+        "market": "Вторичка РФ (Авито) / Остатки"
+      },
+      "match_rules": {
+        "must": [
+          "7700",
+          "xt"
+        ],
+        "must_not": [
+          "laptop"
+        ],
+        "vram": 12
+      },
+      "pricing": {
+        "live": false,
+        "price": 46000,
+        "min_price": 46000,
+        "median_price": 46000,
+        "max_price": 46000,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито) / Остатки",
+        "msrp_rub": 34794,
+        "markup_pct": 32.2,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=Radeon%20RX%207700%20XT",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20Radeon%20RX%207700%20XT%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rx-7600",
+      "name": "Radeon RX 7600 8GB",
+      "vendor": "AMD",
+      "series": "RX 7000 (RDNA 3)",
+      "arch": "RDNA 3 (Navi 33 XL)",
+      "process_nm": 6,
+      "year": 2023,
+      "vram_gb": 8,
+      "vram_type": "GDDR6",
+      "bus_bit": 128,
+      "bandwidth_gbs": 288,
+      "cores": 2048,
+      "boost_mhz": 2655,
+      "tflops_fp32": 21.8,
+      "tdp_w": 165,
+      "psu_w": 550,
+      "power_conn": "1x 8-pin",
+      "pcie": "PCIe 4.0 x8",
+      "upscaler": "FSR 3.1 (Frame Gen)",
+      "msrp_usd": 269,
+      "perf": {
+        "1080p": 96,
+        "1440p": 94,
+        "4k": 88,
+        "rt": 78,
+        "work": 86
+      },
+      "fps": {
+        "1080p": 82,
+        "1440p": 55,
+        "4k": 28
+      },
+      "ru_fallback": {
+        "price": 44021,
+        "market": "Розница РФ"
+      },
+      "match_rules": {
+        "must": [
+          "7600"
+        ],
+        "must_not": [
+          "xt",
+          "laptop"
+        ],
+        "vram": 8
+      },
+      "pricing": {
+        "live": true,
+        "price": 44021,
+        "min_price": 44021,
+        "median_price": 44960,
+        "max_price": 45900,
+        "offers_count": 2,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 22338,
+        "markup_pct": 97.1,
+        "offers": [
+          {
+            "title": "Radeon RX 7600 ASRock Challenger 8GB OC (RX7600 CL 8GO)",
+            "price": 44021,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/351913.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "Radeon RX 7600 Sapphire Pulse 8Gb (11324-01-20G)",
+            "price": 45900,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/359655.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=Radeon%20RX%207600%208GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20Radeon%20RX%207600%208GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "arc-b580",
+      "name": "Intel Arc B580 12GB",
+      "vendor": "Intel",
+      "series": "Arc Battlemage",
+      "arch": "Xe2-HPG (BMG-G21)",
+      "process_nm": 5,
+      "year": 2024,
+      "vram_gb": 12,
+      "vram_type": "GDDR6",
+      "bus_bit": 192,
+      "bandwidth_gbs": 456,
+      "cores": 2560,
+      "boost_mhz": 2670,
+      "tflops_fp32": 27.3,
+      "tdp_w": 190,
+      "psu_w": 600,
+      "power_conn": "1x 8-pin",
+      "pcie": "PCIe 4.0 x8",
+      "upscaler": "XeSS 2 (Frame Gen)",
+      "msrp_usd": 249,
+      "perf": {
+        "1080p": 106,
+        "1440p": 112,
+        "4k": 114,
+        "rt": 108,
+        "work": 112
+      },
+      "fps": {
+        "1080p": 90,
+        "1440p": 66,
+        "4k": 36
+      },
+      "ru_fallback": {
+        "price": 34500,
+        "market": "Маркетплейсы / Вторичка РФ"
+      },
+      "match_rules": {
+        "must": [
+          "b580"
+        ],
+        "must_not": [
+          "laptop"
+        ],
+        "vram": 12
+      },
+      "pricing": {
+        "live": false,
+        "price": 34500,
+        "min_price": 34500,
+        "median_price": 34500,
+        "max_price": 34500,
+        "offers_count": 0,
+        "source": "Маркетплейсы / Вторичка РФ",
+        "msrp_rub": 20677,
+        "markup_pct": 66.9,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=Intel%20Arc%20B580%2012GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20Intel%20Arc%20B580%2012GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "arc-a770",
+      "name": "Intel Arc A770 16GB",
+      "vendor": "Intel",
+      "series": "Arc Alchemist",
+      "arch": "Xe-HPG (ACM-G10)",
+      "process_nm": 6,
+      "year": 2022,
+      "vram_gb": 16,
+      "vram_type": "GDDR6",
+      "bus_bit": 256,
+      "bandwidth_gbs": 560,
+      "cores": 4096,
+      "boost_mhz": 2100,
+      "tflops_fp32": 19.7,
+      "tdp_w": 225,
+      "psu_w": 600,
+      "power_conn": "1x 8-pin + 1x 6-pin",
+      "pcie": "PCIe 4.0 x16",
+      "upscaler": "XeSS 1.3",
+      "msrp_usd": 329,
+      "perf": {
+        "1080p": 92,
+        "1440p": 96,
+        "4k": 98,
+        "rt": 90,
+        "work": 98
+      },
+      "fps": {
+        "1080p": 78,
+        "1440p": 56,
+        "4k": 30
+      },
+      "ru_fallback": {
+        "price": 27000,
+        "market": "Вторичка РФ (Авито)"
+      },
+      "match_rules": {
+        "must": [
+          "a770"
+        ],
+        "must_not": [
+          "laptop"
+        ],
+        "vram": 16
+      },
+      "pricing": {
+        "live": false,
+        "price": 27000,
+        "min_price": 27000,
+        "median_price": 27000,
+        "max_price": 27000,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито)",
+        "msrp_rub": 27320,
+        "markup_pct": -1.2,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=Intel%20Arc%20A770%2016GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20Intel%20Arc%20A770%2016GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-3080",
+      "name": "GeForce RTX 3080 10GB",
+      "vendor": "NVIDIA",
+      "series": "RTX 30 (Ampere)",
+      "arch": "Ampere (GA102)",
+      "process_nm": 8,
+      "year": 2020,
+      "vram_gb": 10,
+      "vram_type": "GDDR6X",
+      "bus_bit": 320,
+      "bandwidth_gbs": 760,
+      "cores": 8704,
+      "boost_mhz": 1710,
+      "tflops_fp32": 29.8,
+      "tdp_w": 320,
+      "psu_w": 750,
+      "power_conn": "2x 8-pin",
+      "pcie": "PCIe 4.0 x16",
+      "upscaler": "DLSS 3.7 (без FG)",
+      "msrp_usd": 699,
+      "perf": {
+        "1080p": 135,
+        "1440p": 144,
+        "4k": 149,
+        "rt": 146,
+        "work": 145
+      },
+      "fps": {
+        "1080p": 114,
+        "1440p": 85,
+        "4k": 48
+      },
+      "ru_fallback": {
+        "price": 39500,
+        "market": "Вторичка РФ (Авито)"
+      },
+      "match_rules": {
+        "must": [
+          "3080"
+        ],
+        "must_not": [
+          "ti",
+          "12g",
+          "laptop"
+        ],
+        "vram": 10
+      },
+      "pricing": {
+        "live": false,
+        "price": 39500,
+        "min_price": 39500,
+        "median_price": 39500,
+        "max_price": 39500,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито)",
+        "msrp_rub": 58045,
+        "markup_pct": -31.9,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%203080%2010GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%203080%2010GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-3070",
+      "name": "GeForce RTX 3070 8GB",
+      "vendor": "NVIDIA",
+      "series": "RTX 30 (Ampere)",
+      "arch": "Ampere (GA104)",
+      "process_nm": 8,
+      "year": 2020,
+      "vram_gb": 8,
+      "vram_type": "GDDR6",
+      "bus_bit": 256,
+      "bandwidth_gbs": 448,
+      "cores": 5888,
+      "boost_mhz": 1725,
+      "tflops_fp32": 20.3,
+      "tdp_w": 220,
+      "psu_w": 650,
+      "power_conn": "2x 8-pin / 12-pin",
+      "pcie": "PCIe 4.0 x16",
+      "upscaler": "DLSS 3.7 (без FG)",
+      "msrp_usd": 499,
+      "perf": {
+        "1080p": 112,
+        "1440p": 115,
+        "4k": 112,
+        "rt": 111,
+        "work": 112
+      },
+      "fps": {
+        "1080p": 95,
+        "1440p": 68,
+        "4k": 36
+      },
+      "ru_fallback": {
+        "price": 29500,
+        "market": "Вторичка РФ (Авито)"
+      },
+      "match_rules": {
+        "must": [
+          "3070"
+        ],
+        "must_not": [
+          "ti",
+          "laptop"
+        ],
+        "vram": 8
+      },
+      "pricing": {
+        "live": true,
+        "price": 46337,
+        "min_price": 46337,
+        "median_price": 46337,
+        "max_price": 46337,
+        "offers_count": 1,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 41437,
+        "markup_pct": 11.8,
+        "offers": [
+          {
+            "title": "GeForce RTX 3070 AFOX 8GB (AF3070-8192D6H7-V2)",
+            "price": 46337,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/607979.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%203070%208GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%203070%208GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-3060-ti",
+      "name": "GeForce RTX 3060 Ti 8GB",
+      "vendor": "NVIDIA",
+      "series": "RTX 30 (Ampere)",
+      "arch": "Ampere (GA104)",
+      "process_nm": 8,
+      "year": 2020,
+      "vram_gb": 8,
+      "vram_type": "GDDR6",
+      "bus_bit": 256,
+      "bandwidth_gbs": 448,
+      "cores": 4864,
+      "boost_mhz": 1665,
+      "tflops_fp32": 16.2,
+      "tdp_w": 200,
+      "psu_w": 600,
+      "power_conn": "1x 8-pin",
+      "pcie": "PCIe 4.0 x16",
+      "upscaler": "DLSS 3.7 (без FG)",
+      "msrp_usd": 399,
+      "perf": {
+        "1080p": 99,
+        "1440p": 101,
+        "4k": 98,
+        "rt": 96,
+        "work": 97
+      },
+      "fps": {
+        "1080p": 84,
+        "1440p": 60,
+        "4k": 31
+      },
+      "ru_fallback": {
+        "price": 40933,
+        "market": "Розница РФ / Авито ~24к"
+      },
+      "match_rules": {
+        "must": [
+          "3060",
+          "ti"
+        ],
+        "must_not": [
+          "laptop"
+        ],
+        "vram": 8
+      },
+      "pricing": {
+        "live": true,
+        "price": 40933,
+        "min_price": 40933,
+        "median_price": 40933,
+        "max_price": 40933,
+        "offers_count": 1,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 33133,
+        "markup_pct": 23.5,
+        "offers": [
+          {
+            "title": "GeForce RTX 3060 Ti AFOX 8Gb (AF3060TI-8192D6H7-V6)",
+            "price": 40933,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/605729.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%203060%20Ti%208GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%203060%20Ti%208GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-3060-12",
+      "name": "GeForce RTX 3060 12GB",
+      "vendor": "NVIDIA",
+      "series": "RTX 30 (Ampere)",
+      "arch": "Ampere (GA106)",
+      "process_nm": 8,
+      "year": 2021,
+      "vram_gb": 12,
+      "vram_type": "GDDR6",
+      "bus_bit": 192,
+      "bandwidth_gbs": 360,
+      "cores": 3584,
+      "boost_mhz": 1777,
+      "tflops_fp32": 12.7,
+      "tdp_w": 170,
+      "psu_w": 550,
+      "power_conn": "1x 8-pin",
+      "pcie": "PCIe 4.0 x16",
+      "upscaler": "DLSS 3.7 (без FG)",
+      "msrp_usd": 329,
+      "perf": {
+        "1080p": 82,
+        "1440p": 83,
+        "4k": 84,
+        "rt": 79,
+        "work": 88
+      },
+      "fps": {
+        "1080p": 70,
+        "1440p": 49,
+        "4k": 26
+      },
+      "ru_fallback": {
+        "price": 39938,
+        "market": "Розница РФ"
+      },
+      "match_rules": {
+        "must": [
+          "3060"
+        ],
+        "must_not": [
+          "ti",
+          "8g",
+          "8 гб",
+          "laptop"
+        ],
+        "vram": 12
+      },
+      "pricing": {
+        "live": true,
+        "price": 39938,
+        "min_price": 39938,
+        "median_price": 43790,
+        "max_price": 45946,
+        "offers_count": 7,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 27320,
+        "markup_pct": 46.2,
+        "offers": [
+          {
+            "title": "GeForce RTX 3060 CBR 12GB (VGA-STX3060-12G-SRTL)",
+            "price": 39938,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/623562.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 3060 AFOX 12Gb (AF3060-12GD6H7-V4)",
+            "price": 40933,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/598175.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 3060 Palit Infinity 2 OC 12GB (NE63060U19K9-PG190L)",
+            "price": 43072,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/616537.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 3060 MSI 12Gb (RTX 3060 VENTUS 2X 12G OC)",
+            "price": 43790,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/318337.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 3060 Gigabyte 12Gb (GV-N3060WF2OC-12GD 2.0)",
+            "price": 43910,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/343934.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 3060 Gigabyte 12Gb LHR (GV-N3060GAMING OC-12GD 2.0)",
+            "price": 44800,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/306636.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%203060%2012GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%203060%2012GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-3050-8",
+      "name": "GeForce RTX 3050 8GB",
+      "vendor": "NVIDIA",
+      "series": "RTX 30 (Ampere)",
+      "arch": "Ampere (GA106)",
+      "process_nm": 8,
+      "year": 2022,
+      "vram_gb": 8,
+      "vram_type": "GDDR6",
+      "bus_bit": 128,
+      "bandwidth_gbs": 224,
+      "cores": 2560,
+      "boost_mhz": 1777,
+      "tflops_fp32": 9.1,
+      "tdp_w": 130,
+      "psu_w": 450,
+      "power_conn": "1x 8-pin",
+      "pcie": "PCIe 4.0 x8",
+      "upscaler": "DLSS 3.7 (без FG)",
+      "msrp_usd": 249,
+      "perf": {
+        "1080p": 61,
+        "1440p": 59,
+        "4k": 55,
+        "rt": 54,
+        "work": 60
+      },
+      "fps": {
+        "1080p": 52,
+        "1440p": 35,
+        "4k": 17
+      },
+      "ru_fallback": {
+        "price": 31666,
+        "market": "Розница РФ"
+      },
+      "match_rules": {
+        "must": [
+          "3050"
+        ],
+        "must_not": [
+          "6g",
+          "6 гб",
+          "laptop"
+        ],
+        "vram": 8
+      },
+      "pricing": {
+        "live": true,
+        "price": 31666,
+        "min_price": 31666,
+        "median_price": 33050,
+        "max_price": 35220,
+        "offers_count": 5,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 20677,
+        "markup_pct": 53.1,
+        "offers": [
+          {
+            "title": "GeForce RTX 3050 AFOX 8Gb (AF3050-8GD6H5)",
+            "price": 31666,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/565908.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 3050 AFOX 8Gb (AF3050-8GD6H7-V2)",
+            "price": 31666,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/602097.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 3050 MSI 8Gb (RTX 3050 VENTUS 2X XS 8G OC)",
+            "price": 33050,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/359398.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 3050 ASUS 8Gb (DUAL-RTX3050-O8G-V2)",
+            "price": 33945,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/359659.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 3050 Gigabyte 8Gb (GV-N3050WF2OCV2-8GD)",
+            "price": 35220,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/381663.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%203050%208GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%203050%208GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-3050-6",
+      "name": "GeForce RTX 3050 6GB",
+      "vendor": "NVIDIA",
+      "series": "RTX 30 (Ampere)",
+      "arch": "Ampere (GA107)",
+      "process_nm": 8,
+      "year": 2024,
+      "vram_gb": 6,
+      "vram_type": "GDDR6",
+      "bus_bit": 96,
+      "bandwidth_gbs": 168,
+      "cores": 2304,
+      "boost_mhz": 1470,
+      "tflops_fp32": 6.8,
+      "tdp_w": 70,
+      "psu_w": 350,
+      "power_conn": "Без доп. питания",
+      "pcie": "PCIe 4.0 x8",
+      "upscaler": "DLSS 3.7 (без FG)",
+      "msrp_usd": 179,
+      "perf": {
+        "1080p": 48,
+        "1440p": 45,
+        "4k": 40,
+        "rt": 40,
+        "work": 46
+      },
+      "fps": {
+        "1080p": 41,
+        "1440p": 27,
+        "4k": 12
+      },
+      "ru_fallback": {
+        "price": 26905,
+        "market": "Розница РФ"
+      },
+      "match_rules": {
+        "must": [
+          "3050"
+        ],
+        "must_not": [
+          "8g",
+          "8 гб",
+          "laptop"
+        ],
+        "vram": 6
+      },
+      "pricing": {
+        "live": true,
+        "price": 26905,
+        "min_price": 26905,
+        "median_price": 29564,
+        "max_price": 32108,
+        "offers_count": 7,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 14864,
+        "markup_pct": 81.0,
+        "offers": [
+          {
+            "title": "GeForce RTX 3050 Palit StormX 6Gb (NE63050018JE-1072F)",
+            "price": 26905,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/537667.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 3050 ASUS OC 6Gb (DUAL-RTX3050-O6G)",
+            "price": 27848,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/448413.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 3050 Gigabyte OC 6Gb (GV-N3050WF2OCV2-6GD)",
+            "price": 28190,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/541944.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 3050 Palit StormX OC 6Gb (NE63050S18JE-1072F)",
+            "price": 29564,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/537668.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 3050 MSI OC 6Gb (RTX 3050 LP E 6G OC)",
+            "price": 30657,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/601119.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "GeForce RTX 3050 MSI 6Gb (RTX 3050 VENTUS 2X E 6G OC)",
+            "price": 31048,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/487701.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%203050%206GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%203050%206GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rx-6800-xt",
+      "name": "Radeon RX 6800 XT 16GB",
+      "vendor": "AMD",
+      "series": "RX 6000 (RDNA 2)",
+      "arch": "RDNA 2 (Navi 21 XT)",
+      "process_nm": 7,
+      "year": 2020,
+      "vram_gb": 16,
+      "vram_type": "GDDR6",
+      "bus_bit": 256,
+      "bandwidth_gbs": 512,
+      "cores": 4608,
+      "boost_mhz": 2250,
+      "tflops_fp32": 20.7,
+      "tdp_w": 300,
+      "psu_w": 750,
+      "power_conn": "2x 8-pin",
+      "pcie": "PCIe 4.0 x16",
+      "upscaler": "FSR 3.1",
+      "msrp_usd": 649,
+      "perf": {
+        "1080p": 138,
+        "1440p": 145,
+        "4k": 147,
+        "rt": 106,
+        "work": 125
+      },
+      "fps": {
+        "1080p": 116,
+        "1440p": 86,
+        "4k": 47
+      },
+      "ru_fallback": {
+        "price": 38000,
+        "market": "Вторичка РФ (Авито)"
+      },
+      "match_rules": {
+        "must": [
+          "6800",
+          "xt"
+        ],
+        "must_not": [
+          "laptop"
+        ],
+        "vram": 16
+      },
+      "pricing": {
+        "live": false,
+        "price": 38000,
+        "min_price": 38000,
+        "median_price": 38000,
+        "max_price": 38000,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито)",
+        "msrp_rub": 53893,
+        "markup_pct": -29.5,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=Radeon%20RX%206800%20XT%2016GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20Radeon%20RX%206800%20XT%2016GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rx-6700-xt",
+      "name": "Radeon RX 6700 XT 12GB",
+      "vendor": "AMD",
+      "series": "RX 6000 (RDNA 2)",
+      "arch": "RDNA 2 (Navi 22 XT)",
+      "process_nm": 7,
+      "year": 2021,
+      "vram_gb": 12,
+      "vram_type": "GDDR6",
+      "bus_bit": 192,
+      "bandwidth_gbs": 384,
+      "cores": 2560,
+      "boost_mhz": 2581,
+      "tflops_fp32": 13.2,
+      "tdp_w": 230,
+      "psu_w": 650,
+      "power_conn": "1x 8-pin + 1x 6-pin",
+      "pcie": "PCIe 4.0 x16",
+      "upscaler": "FSR 3.1",
+      "msrp_usd": 479,
+      "perf": {
+        "1080p": 104,
+        "1440p": 106,
+        "4k": 103,
+        "rt": 76,
+        "work": 92
+      },
+      "fps": {
+        "1080p": 88,
+        "1440p": 63,
+        "4k": 33
+      },
+      "ru_fallback": {
+        "price": 26500,
+        "market": "Вторичка РФ (Авито)"
+      },
+      "match_rules": {
+        "must": [
+          "6700",
+          "xt"
+        ],
+        "must_not": [
+          "laptop"
+        ],
+        "vram": 12
+      },
+      "pricing": {
+        "live": false,
+        "price": 26500,
+        "min_price": 26500,
+        "median_price": 26500,
+        "max_price": 26500,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито)",
+        "msrp_rub": 39776,
+        "markup_pct": -33.4,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=Radeon%20RX%206700%20XT%2012GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20Radeon%20RX%206700%20XT%2012GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rx-6600",
+      "name": "Radeon RX 6600 8GB",
+      "vendor": "AMD",
+      "series": "RX 6000 (RDNA 2)",
+      "arch": "RDNA 2 (Navi 23 XL)",
+      "process_nm": 7,
+      "year": 2021,
+      "vram_gb": 8,
+      "vram_type": "GDDR6",
+      "bus_bit": 128,
+      "bandwidth_gbs": 224,
+      "cores": 1792,
+      "boost_mhz": 2491,
+      "tflops_fp32": 8.9,
+      "tdp_w": 132,
+      "psu_w": 450,
+      "power_conn": "1x 8-pin",
+      "pcie": "PCIe 4.0 x8",
+      "upscaler": "FSR 3.1",
+      "msrp_usd": 329,
+      "perf": {
+        "1080p": 76,
+        "1440p": 73,
+        "4k": 68,
+        "rt": 52,
+        "work": 66
+      },
+      "fps": {
+        "1080p": 65,
+        "1440p": 43,
+        "4k": 21
+      },
+      "ru_fallback": {
+        "price": 17500,
+        "market": "Вторичка РФ (Авито)"
+      },
+      "match_rules": {
+        "must": [
+          "6600"
+        ],
+        "must_not": [
+          "xt",
+          "6650",
+          "laptop"
+        ],
+        "vram": 8
+      },
+      "pricing": {
+        "live": false,
+        "price": 17500,
+        "min_price": 17500,
+        "median_price": 17500,
+        "max_price": 17500,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито)",
+        "msrp_rub": 27320,
+        "markup_pct": -35.9,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=Radeon%20RX%206600%208GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20Radeon%20RX%206600%208GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rtx-2060-super",
+      "name": "GeForce RTX 2060 Super 8GB",
+      "vendor": "NVIDIA",
+      "series": "RTX 20 (Turing)",
+      "arch": "Turing (TU106)",
+      "process_nm": 12,
+      "year": 2019,
+      "vram_gb": 8,
+      "vram_type": "GDDR6",
+      "bus_bit": 256,
+      "bandwidth_gbs": 448,
+      "cores": 2176,
+      "boost_mhz": 1650,
+      "tflops_fp32": 7.2,
+      "tdp_w": 175,
+      "psu_w": 550,
+      "power_conn": "1x 8-pin",
+      "pcie": "PCIe 3.0 x16",
+      "upscaler": "DLSS 3.7 (без FG)",
+      "msrp_usd": 399,
+      "perf": {
+        "1080p": 70,
+        "1440p": 69,
+        "4k": 66,
+        "rt": 58,
+        "work": 67
+      },
+      "fps": {
+        "1080p": 60,
+        "1440p": 41,
+        "4k": 20
+      },
+      "ru_fallback": {
+        "price": 16500,
+        "market": "Вторичка РФ (Авито)"
+      },
+      "match_rules": {
+        "must": [
+          "2060",
+          "super"
+        ],
+        "must_not": [
+          "laptop"
+        ],
+        "vram": 8
+      },
+      "pricing": {
+        "live": true,
+        "price": 29000,
+        "min_price": 29000,
+        "median_price": 29000,
+        "max_price": 29000,
+        "offers_count": 1,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 33133,
+        "markup_pct": -12.5,
+        "offers": [
+          {
+            "title": "GeForce RTX 2060 Super CBR 8GB (VGA-STX2060S-8G-RTL)",
+            "price": 29000,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/609833.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20RTX%202060%20Super%208GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20RTX%202060%20Super%208GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "gtx-1660-super",
+      "name": "GeForce GTX 1660 Super 6GB",
+      "vendor": "NVIDIA",
+      "series": "GTX 16 (Turing)",
+      "arch": "Turing (TU116)",
+      "process_nm": 12,
+      "year": 2019,
+      "vram_gb": 6,
+      "vram_type": "GDDR6",
+      "bus_bit": 192,
+      "bandwidth_gbs": 336,
+      "cores": 1408,
+      "boost_mhz": 1785,
+      "tflops_fp32": 5.0,
+      "tdp_w": 125,
+      "psu_w": 450,
+      "power_conn": "1x 8-pin",
+      "pcie": "PCIe 3.0 x16",
+      "upscaler": "FSR / XeSS (без RT/DLSS)",
+      "msrp_usd": 229,
+      "perf": {
+        "1080p": 54,
+        "1440p": 51,
+        "4k": 46,
+        "rt": 22,
+        "work": 45
+      },
+      "fps": {
+        "1080p": 46,
+        "1440p": 30,
+        "4k": 14
+      },
+      "ru_fallback": {
+        "price": 11500,
+        "market": "Вторичка РФ (Авито)"
+      },
+      "match_rules": {
+        "must": [
+          "1660",
+          "super"
+        ],
+        "must_not": [
+          "ti",
+          "laptop"
+        ],
+        "vram": 6
+      },
+      "pricing": {
+        "live": false,
+        "price": 11500,
+        "min_price": 11500,
+        "median_price": 11500,
+        "max_price": 11500,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито)",
+        "msrp_rub": 19016,
+        "markup_pct": -39.5,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20GTX%201660%20Super%206GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20GTX%201660%20Super%206GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "gtx-1080-ti",
+      "name": "GeForce GTX 1080 Ti 11GB",
+      "vendor": "NVIDIA",
+      "series": "GTX 10 (Pascal)",
+      "arch": "Pascal (GP102)",
+      "process_nm": 16,
+      "year": 2017,
+      "vram_gb": 11,
+      "vram_type": "GDDR5X",
+      "bus_bit": 352,
+      "bandwidth_gbs": 484,
+      "cores": 3584,
+      "boost_mhz": 1582,
+      "tflops_fp32": 11.3,
+      "tdp_w": 250,
+      "psu_w": 600,
+      "power_conn": "1x 8-pin + 1x 6-pin",
+      "pcie": "PCIe 3.0 x16",
+      "upscaler": "FSR / XeSS (без RT/DLSS)",
+      "msrp_usd": 699,
+      "perf": {
+        "1080p": 76,
+        "1440p": 77,
+        "4k": 76,
+        "rt": 28,
+        "work": 64
+      },
+      "fps": {
+        "1080p": 65,
+        "1440p": 45,
+        "4k": 24
+      },
+      "ru_fallback": {
+        "price": 15500,
+        "market": "Вторичка РФ (Авито)"
+      },
+      "match_rules": {
+        "must": [
+          "1080",
+          "ti"
+        ],
+        "must_not": [
+          "laptop"
+        ],
+        "vram": 11
+      },
+      "pricing": {
+        "live": false,
+        "price": 15500,
+        "min_price": 15500,
+        "median_price": 15500,
+        "max_price": 15500,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито)",
+        "msrp_rub": 58045,
+        "markup_pct": -73.3,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20GTX%201080%20Ti%2011GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20GTX%201080%20Ti%2011GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "gtx-1060-6",
+      "name": "GeForce GTX 1060 6GB",
+      "vendor": "NVIDIA",
+      "series": "GTX 10 (Pascal)",
+      "arch": "Pascal (GP106)",
+      "process_nm": 16,
+      "year": 2016,
+      "vram_gb": 6,
+      "vram_type": "GDDR5",
+      "bus_bit": 192,
+      "bandwidth_gbs": 192,
+      "cores": 1280,
+      "boost_mhz": 1708,
+      "tflops_fp32": 4.4,
+      "tdp_w": 120,
+      "psu_w": 400,
+      "power_conn": "1x 6-pin",
+      "pcie": "PCIe 3.0 x16",
+      "upscaler": "FSR (без RT/DLSS)",
+      "msrp_usd": 249,
+      "perf": {
+        "1080p": 36,
+        "1440p": 33,
+        "4k": 29,
+        "rt": 12,
+        "work": 30
+      },
+      "fps": {
+        "1080p": 31,
+        "1440p": 19,
+        "4k": 9
+      },
+      "ru_fallback": {
+        "price": 7500,
+        "market": "Вторичка РФ (Авито)"
+      },
+      "match_rules": {
+        "must": [
+          "1060"
+        ],
+        "must_not": [
+          "3g",
+          "3 гб",
+          "laptop"
+        ],
+        "vram": 6
+      },
+      "pricing": {
+        "live": false,
+        "price": 7500,
+        "min_price": 7500,
+        "median_price": 7500,
+        "max_price": 7500,
+        "offers_count": 0,
+        "source": "Вторичка РФ (Авито)",
+        "msrp_rub": 20677,
+        "markup_pct": -63.7,
+        "offers": [],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=GeForce%20GTX%201060%206GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20GeForce%20GTX%201060%206GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    },
+    {
+      "id": "rx-580-8",
+      "name": "Radeon RX 580 8GB",
+      "vendor": "AMD",
+      "series": "RX 500 (Polaris)",
+      "arch": "GCN 4.0 (Polaris 20)",
+      "process_nm": 14,
+      "year": 2017,
+      "vram_gb": 8,
+      "vram_type": "GDDR5",
+      "bus_bit": 256,
+      "bandwidth_gbs": 256,
+      "cores": 2304,
+      "boost_mhz": 1340,
+      "tflops_fp32": 6.2,
+      "tdp_w": 185,
+      "psu_w": 500,
+      "power_conn": "1x 8-pin",
+      "pcie": "PCIe 3.0 x16",
+      "upscaler": "FSR (без RT)",
+      "msrp_usd": 229,
+      "perf": {
+        "1080p": 35,
+        "1440p": 32,
+        "4k": 29,
+        "rt": 10,
+        "work": 29
+      },
+      "fps": {
+        "1080p": 30,
+        "1440p": 19,
+        "4k": 9
+      },
+      "ru_fallback": {
+        "price": 6500,
+        "market": "Вторичка РФ (Авито / рефаб)"
+      },
+      "match_rules": {
+        "must": [
+          "580"
+        ],
+        "must_not": [
+          "b580",
+          "a580",
+          "4g",
+          "4 гб",
+          "laptop"
+        ],
+        "vram": 8
+      },
+      "pricing": {
+        "live": true,
+        "price": 13131,
+        "min_price": 13131,
+        "median_price": 13324,
+        "max_price": 13517,
+        "offers_count": 2,
+        "source": "Розница РФ • CompDay (онлайн)",
+        "msrp_rub": 19016,
+        "markup_pct": -30.9,
+        "offers": [
+          {
+            "title": "Radeon RX 580 AFOX 8Gb (AFRX580-8192D5H3-V3)",
+            "price": 13131,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/569545.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          },
+          {
+            "title": "Radeon RX 580 CBR 8GB (VGA-STX580-8G-RTL)",
+            "price": 13517,
+            "url": "https://www.compday.ru/komplektuyuszie/videokarty/609830.htm",
+            "image": "https://www.compday.ru/assets/img/loading/fff-000.gif"
+          }
+        ],
+        "avito_search": "https://www.avito.ru/all/tovary_dlya_kompyutera/komplektuyuschie/videokarty?q=Radeon%20RX%20580%208GB",
+        "dns_search": "https://yandex.ru/search/?text=%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BA%D0%B0%D1%80%D1%82%D1%83%20Radeon%20RX%20580%208GB%20%D1%86%D0%B5%D0%BD%D0%B0%20%D1%80%D1%83%D0%B1"
+      }
+    }
+  ]
+}
